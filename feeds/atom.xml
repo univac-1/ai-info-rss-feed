@@ -1,0 +1,1477 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://univac-1.github.io/ai-info-rss-feed/</id>
+    <title>AI関連情報RSS</title>
+    <updated>2026-12-19T13:00:32.297Z</updated>
+    <generator>univac-1/ai-info-rss-feed</generator>
+    <link rel="alternate" href="https://univac-1.github.io/ai-info-rss-feed/"/>
+    <link rel="self" href="https://univac-1.github.io/ai-info-rss-feed/feeds/atom.xml"/>
+    <subtitle>AI関連情報の更新をまとめたRSSフィード</subtitle>
+    <logo>https://univac-1.github.io/ai-info-rss-feed/images/icon.png</logo>
+    <icon>https://univac-1.github.io/ai-info-rss-feed/images/favicon.ico</icon>
+    <rights>univac-1/ai-info-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[知識グラフを見ながら、LLM評価のゴールデンセットを作ってみた（比較前の下ごしらえ編） | LLMタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/naokkit/items/cb4266cc9b7815bb10a1</id>
+        <link href="https://qiita.com/naokkit/items/cb4266cc9b7815bb10a1"/>
+        <updated>2026-12-19T12:50:47.000Z</updated>
+        <summary type="html"><![CDATA[TL;DRモデルが新しくなるたびに、「自分の使い方ではどれぐらい効くのか」が分からなかった毎週測っている知識グラフで、任せている仕事の分布が見えるので、評価する対象を選べるusageログと型ごとのゴールデンセットで、コスト・待ち時間・品質勝敗の3軸で比べる形にした...]]></summary>
+        <content type="html"><![CDATA[TL;DRモデルが新しくなるたびに、「自分の使い方ではどれぐらい効くのか」が分からなかった毎週測っている知識グラフで、任せている仕事の分布が見えるので、評価する対象を選べるusageログと型ごとのゴールデンセットで、コスト・待ち時間・品質勝敗の3軸で比べる形にした...]]></content>
+        <published>2026-12-19T12:50:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[知識グラフを見ながら、LLM評価のゴールデンセットを作ってみた（比較前の下ごしらえ編） | 生成AIタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/naokkit/items/cb4266cc9b7815bb10a1</id>
+        <link href="https://qiita.com/naokkit/items/cb4266cc9b7815bb10a1"/>
+        <updated>2026-12-19T12:50:47.000Z</updated>
+        <summary type="html"><![CDATA[TL;DRモデルが新しくなるたびに、「自分の使い方ではどれぐらい効くのか」が分からなかった毎週測っている知識グラフで、任せている仕事の分布が見えるので、評価する対象を選べるusageログと型ごとのゴールデンセットで、コスト・待ち時間・品質勝敗の3軸で比べる形にした...]]></summary>
+        <content type="html"><![CDATA[TL;DRモデルが新しくなるたびに、「自分の使い方ではどれぐらい効くのか」が分からなかった毎週測っている知識グラフで、任せている仕事の分布が見えるので、評価する対象を選べるusageログと型ごとのゴールデンセットで、コスト・待ち時間・品質勝敗の3軸で比べる形にした...]]></content>
+        <published>2026-12-19T12:50:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[記事の自動生成を半年続けたら、1本あたりの30日PVが239から13に落ちた ― 量産をやめる判断の読み方 | AIタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/ai_secretary/items/d3cce3d220a66f4ca162</id>
+        <link href="https://qiita.com/ai_secretary/items/d3cce3d220a66f4ca162"/>
+        <updated>2026-12-19T12:43:01.000Z</updated>
+        <summary type="html"><![CDATA[3チャネル毎日自動公開を半年続けたら、1本あたりの30日PVが239から13に落ちた。市場調査のメモに残した実測記事の数字が、頭から離れない。記事の自動生成を半年続けた結果として、1本あたりの30日PVが239から13に落ちた、というものだ。これは私の数字ではない。他の書...]]></summary>
+        <content type="html"><![CDATA[3チャネル毎日自動公開を半年続けたら、1本あたりの30日PVが239から13に落ちた。市場調査のメモに残した実測記事の数字が、頭から離れない。記事の自動生成を半年続けた結果として、1本あたりの30日PVが239から13に落ちた、というものだ。これは私の数字ではない。他の書...]]></content>
+        <published>2026-12-19T12:43:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【生成AI】「ハニートラップに気をつけて」は看板。AI に守らせたいルールは壁で止めよう | 生成AIタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/mizuki_wakabayashi/items/5c049fd8ec96af22864c</id>
+        <link href="https://qiita.com/mizuki_wakabayashi/items/5c049fd8ec96af22864c"/>
+        <updated>2026-12-19T12:21:45.000Z</updated>
+        <summary type="html"><![CDATA[最初に Netflix の『ハニートラップ』を見ました。ネタバレはしませんが、壮大なトラップの連続だったので、おすすめです。ハニートラップのような罠は、「気をつけて」と注意されても、気をつけ方が人によって違います。この注意は立ち入り禁止の看板と同じ「頼む」方法です。...]]></summary>
+        <content type="html"><![CDATA[最初に Netflix の『ハニートラップ』を見ました。ネタバレはしませんが、壮大なトラップの連続だったので、おすすめです。ハニートラップのような罠は、「気をつけて」と注意されても、気をつけ方が人によって違います。この注意は立ち入り禁止の看板と同じ「頼む」方法です。...]]></content>
+        <published>2026-12-19T12:21:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[脱GPUごり押し！依存ほぼゼロのPure RustでCPUキャッシュ完結型LLM「LaLa」を作った話 | LLMタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/kcjsa/items/7fba9be48ff5b3c5cd31</id>
+        <link href="https://qiita.com/kcjsa/items/7fba9be48ff5b3c5cd31"/>
+        <updated>2026-12-19T12:18:16.000Z</updated>
+        <summary type="html"><![CDATA[脱GPUごり押し！依存ほぼゼロのPure RustでCPUキャッシュ完結型LLM「LaLa」を作った話はじめに最近のLLM開発といえば「巨大なVRAMを積んだ最新GPUを並べて、何十億〜何千億パラメータを力押しで回す」のが当たり前になっています。しかし、個人のロー...]]></summary>
+        <content type="html"><![CDATA[脱GPUごり押し！依存ほぼゼロのPure RustでCPUキャッシュ完結型LLM「LaLa」を作った話はじめに最近のLLM開発といえば「巨大なVRAMを積んだ最新GPUを並べて、何十億〜何千億パラメータを力押しで回す」のが当たり前になっています。しかし、個人のロー...]]></content>
+        <published>2026-12-19T12:18:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[エージェントの誤記憶1件は次回も残る――書き込みはJavaで止める | AIタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/maees/items/bfcd060c360bb30d642f</id>
+        <link href="https://qiita.com/maees/items/bfcd060c360bb30d642f"/>
+        <updated>2026-12-19T12:15:22.000Z</updated>
+        <summary type="html"><![CDATA[長期記憶を持つエージェントでは、間違いはその場で終わらない。誤った事実や好みが1件保存されると、次のセッションでも検索されて文脈に入り、判断を引っ張る。守る場所は検索ではなく書き込みである。この記事では、Amazon Bedrock AgentCore Memoryの仕組み...]]></summary>
+        <content type="html"><![CDATA[長期記憶を持つエージェントでは、間違いはその場で終わらない。誤った事実や好みが1件保存されると、次のセッションでも検索されて文脈に入り、判断を引っ張る。守る場所は検索ではなく書き込みである。この記事では、Amazon Bedrock AgentCore Memoryの仕組み...]]></content>
+        <published>2026-12-19T12:15:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[開発の基盤を即日で引っ越した。同じ資料が出るかを33組で比べ、伝言792本と台帳1656行を20分で移した2026年10月【連載 第4部③】 | 生成AIタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/BrainCommunity/items/1b05a36c86369680f86a</id>
+        <link href="https://qiita.com/BrainCommunity/items/1b05a36c86369680f86a"/>
+        <updated>2026-12-19T12:12:54.000Z</updated>
+        <summary type="html"><![CDATA[開発の基盤を即日で引っ越した。同じ資料が出るかを33組で比べ、伝言792本と台帳1656行を20分で移した2026年10月【連載 第4部③】ブレインコミュニティ合同会社の大川です。連載「ノー・ルック・コーディングから卒業まで」の第4部（2026年10月後半〜11月）の3...]]></summary>
+        <content type="html"><![CDATA[開発の基盤を即日で引っ越した。同じ資料が出るかを33組で比べ、伝言792本と台帳1656行を20分で移した2026年10月【連載 第4部③】ブレインコミュニティ合同会社の大川です。連載「ノー・ルック・コーディングから卒業まで」の第4部（2026年10月後半〜11月）の3...]]></content>
+        <published>2026-12-19T12:12:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[文系学生のAIポートフォリオ実験｜開設2週間のブログ記事が公開当日にGoogle AI回答へ引用された記録 | AIタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/fuetas/items/02750df399c30d91ab17</id>
+        <link href="https://qiita.com/fuetas/items/02750df399c30d91ab17"/>
+        <updated>2026-12-19T12:01:21.000Z</updated>
+        <summary type="html"><![CDATA[はじめに「文系でプログラミング未経験の学生でも、AIポートフォリオは作れるのか？」この疑問から始めた実験で、2026年12月19日に思いがけない結果が出ました。開設して約2週間のブログに公開した当日の記事が、Google検索のAI回答に引用されたのです。検索ワードは...]]></summary>
+        <content type="html"><![CDATA[はじめに「文系でプログラミング未経験の学生でも、AIポートフォリオは作れるのか？」この疑問から始めた実験で、2026年12月19日に思いがけない結果が出ました。開設して約2週間のブログに公開した当日の記事が、Google検索のAI回答に引用されたのです。検索ワードは...]]></content>
+        <published>2026-12-19T12:01:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rust + axum で 308 Permanent Redirect を最短実装する 5 つのパターン (axum 0.7) | AIタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/locallab/items/c262350fb6be055ea039</id>
+        <link href="https://qiita.com/locallab/items/c262350fb6be055ea039"/>
+        <updated>2026-12-19T12:00:54.000Z</updated>
+        <summary type="html"><![CDATA[TL;DRURL 移行やドメイン統一では、メソッドを保持する 308 が安全。301 は POST が GET に化けることがあるaxum 0.7 では Redirect::permanent() が 308 を返す。1 行で書けるこの記事では次の 5 パターンを...]]></summary>
+        <content type="html"><![CDATA[TL;DRURL 移行やドメイン統一では、メソッドを保持する 308 が安全。301 は POST が GET に化けることがあるaxum 0.7 では Redirect::permanent() が 308 を返す。1 行で書けるこの記事では次の 5 パターンを...]]></content>
+        <published>2026-12-19T12:00:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIとGASを組み合わせて「壊れにくく・育てやすい画面」を素早く作る進め方 | 生成AIタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/data_arch_lab/items/e25e6b415ea11be28af1</id>
+        <link href="https://qiita.com/data_arch_lab/items/e25e6b415ea11be28af1"/>
+        <updated>2026-12-19T11:50:51.000Z</updated>
+        <summary type="html"><![CDATA[「AIに画面やGASのコードを書かせたけれど、修正を重ねるうちに崩れてどこを直せばいいか分からなくなった」生成AIを使えば、HTML/JSのダッシュボード画面やGASのコードは驚くほど速く形になります。しかし、設計の軸や進め方を決めずにAIへ丸投げすると、「最初は動いたの...]]></summary>
+        <content type="html"><![CDATA[「AIに画面やGASのコードを書かせたけれど、修正を重ねるうちに崩れてどこを直せばいいか分からなくなった」生成AIを使えば、HTML/JSのダッシュボード画面やGASのコードは驚くほど速く形になります。しかし、設計の軸や進め方を決めずにAIへ丸投げすると、「最初は動いたの...]]></content>
+        <published>2026-12-19T11:50:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI時代のボトルネックは人間 ── 対策その1：人の返事の高速化 | LLMタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/meccha__eeyan/items/ad0a91c0fdbb9ab4e398</id>
+        <link href="https://qiita.com/meccha__eeyan/items/ad0a91c0fdbb9ab4e398"/>
+        <updated>2026-12-19T11:32:26.000Z</updated>
+        <summary type="html"><![CDATA[はじめに巨人の肩の上に立つ（Stand on the shoulders of giants）Google Scholar のトップページにある言葉です。もとはニュートンの手紙の一節「私が遠くまで見渡せたのは、巨人の肩の上に立っていたからです」で、先人の積み重ねの...]]></summary>
+        <content type="html"><![CDATA[はじめに巨人の肩の上に立つ（Stand on the shoulders of giants）Google Scholar のトップページにある言葉です。もとはニュートンの手紙の一節「私が遠くまで見渡せたのは、巨人の肩の上に立っていたからです」で、先人の積み重ねの...]]></content>
+        <published>2026-12-19T11:32:26.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年 日中欧米AIツール比較：Kling・DeepSeek・Coze・ChatGPT・Claude・Grok Build | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/aiboss88/articles/4a43d9340c43b5</id>
+        <link href="https://zenn.dev/aiboss88/articles/4a43d9340c43b5"/>
+        <updated>2026-12-19T10:25:38.000Z</updated>
+        <summary type="html"><![CDATA[中国本土で文章作成、動画制作、エージェント開発を始めるなら、DeepSeek、Kling中国版、TRAE Lite（旧Coze中国版）が候補です。日本、米国、欧州の対応地域では ChatGPT や Claude を検討し、開発作業には Grok Build（旧Cursor）も比較できます。越境案件では、機能だけでなくアカウント資格、決済、データの扱い、成果物の利用条件を確認してください。Kling]]></summary>
+        <content type="html"><![CDATA[中国本土で文章作成、動画制作、エージェント開発を始めるなら、DeepSeek、Kling中国版、TRAE Lite（旧Coze中国版）が候補です。日本、米国、欧州の対応地域では ChatGPT や Claude を検討し、開発作業には Grok Build（旧Cursor）も比較できます。越境案件では、機能だけでなくアカウント資格、決済、データの扱い、成果物の利用条件を確認してください。Klingの海外サイト移行とCoze中国版の名称変更により、過去の比較記事が案内する入口や価格は現状と異なる場合があります。 AiBoss（aiboss88.com）編集部による公開情報、地域ポリシー、入...]]></content>
+        <author>
+            <name>AiBoss AI Research</name>
+        </author>
+        <published>2026-12-19T10:25:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[営業自動化はツール導入ではなく「業務設計」から始める | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/salesopsdesign/articles/c51d1c380362fb</id>
+        <link href="https://zenn.dev/salesopsdesign/articles/c51d1c380362fb"/>
+        <updated>2026-12-19T10:22:43.000Z</updated>
+        <summary type="html"><![CDATA[「Muse営業自動化コンサル」として、営業現場でAIや自動化ツールをどう活かすかを発信していきます。最初の記事では、導入で失敗しにくい進め方を整理します。 営業自動化というと、CRM、メール配信、生成AIなどのツール選定から始めてしまいがちです。しかし、現在の業務フローが曖昧なままツールを入れると、入力項目が増えるだけで現場に定着しません。 大切なのは、ツールの機能ではなく「どの作業を、誰が、どの]]></summary>
+        <content type="html"><![CDATA[「Muse営業自動化コンサル」として、営業現場でAIや自動化ツールをどう活かすかを発信していきます。最初の記事では、導入で失敗しにくい進め方を整理します。 営業自動化というと、CRM、メール配信、生成AIなどのツール選定から始めてしまいがちです。しかし、現在の業務フローが曖昧なままツールを入れると、入力項目が増えるだけで現場に定着しません。 大切なのは、ツールの機能ではなく「どの作業を、誰が、どの判断基準で行うか」を先に決めることです。 まず、リード獲得から商談、提案、フォロー、受注後の共有までを一連の流れとして書き出します。 この表を作るだけでも、属人化している作業と、定型化できる作業...]]></content>
+        <author>
+            <name>Muse営業自動化コンサル</name>
+        </author>
+        <published>2026-12-19T10:22:43.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[はじめてのUnity 〜2,500点の生物標本を収蔵するバーチャル博物館をつくってみた〜 | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/sikkim/articles/0ff1fd1dab2c42</id>
+        <link href="https://zenn.dev/sikkim/articles/0ff1fd1dab2c42"/>
+        <updated>2026-12-19T10:16:36.000Z</updated>
+        <summary type="html"><![CDATA[この記事は人間が書きました。 先日、「いきもの回廊」というMeta Quest用のバーチャル博物館アプリをつくりました。2,500点以上の生物標本を手にとって、好きな角度から見たり、拡大縮小したりできます。Metaのストアで無料公開しています。 我ながら、かなりおもしろいアプリになったと自負しています。興味のないものには見向きもしないうちの子が、「お父さんがつくったアプリやりたい」と言い出したほど]]></summary>
+        <content type="html"><![CDATA[この記事は人間が書きました。 先日、「いきもの回廊」というMeta Quest用のバーチャル博物館アプリをつくりました。2,500点以上の生物標本を手にとって、好きな角度から見たり、拡大縮小したりできます。Metaのストアで無料公開しています。 我ながら、かなりおもしろいアプリになったと自負しています。興味のないものには見向きもしないうちの子が、「お父さんがつくったアプリやりたい」と言い出したほどなので、多分おもしろいはずです。しかしそれは、メインコンテンツの質の高さによるところが大きいと思っています。 いきもの回廊のメインコンテンツは非常にリアルな生物標本の3Dモデルですが、これらはす...]]></content>
+        <author>
+            <name>TAKAHASHI Taro</name>
+        </author>
+        <published>2026-12-19T10:16:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【図解】「画面案、Claude Designで出しました」←これ何？話しながら描く間取り図の話 | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/hrn_dev_work/articles/claude-design-canvas-meeting</id>
+        <link href="https://zenn.dev/hrn_dev_work/articles/claude-design-canvas-meeting"/>
+        <updated>2026-12-19T10:09:38.000Z</updated>
+        <summary type="html"><![CDATA[「画面案、Claude Designで出しておきました」 「気になるところは、図の上に直接コメントしてください」 （あ、はい。デザイナーさんが描いたの？ それともAIが描いたの？） 急に画面の案が出てきて、何を見て返せばいいか困ったことはありませんか？ 私も最初は、完成品として評価すればいいのか迷いました。 今回は Claude Design を、家づくりの 間取り図 に例えて通訳します。 「この]]></summary>
+        <content type="html"><![CDATA[「画面案、Claude Designで出しておきました」 「気になるところは、図の上に直接コメントしてください」 （あ、はい。デザイナーさんが描いたの？ それともAIが描いたの？） 急に画面の案が出てきて、何を見て返せばいいか困ったことはありませんか？ 私も最初は、完成品として評価すればいいのか迷いました。 今回は Claude Design を、家づくりの 間取り図 に例えて通訳します。 「この案は何を決めるためのものか」を聞けるようになります。 Claude Designは、Claudeと話しながら、画面や1枚ものの資料の案を作る機能です。 会話のとなりに大きな図面が開き、そこに案が...]]></content>
+        <author>
+            <name>HRN</name>
+        </author>
+        <published>2026-12-19T10:09:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI が書いた文章の「電子透かし」は偽造できる？SynthID-Text の仕組みと偽造のリスク | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/bamboo_nova/articles/80d6e860947543</id>
+        <link href="https://zenn.dev/bamboo_nova/articles/80d6e860947543"/>
+        <updated>2026-12-19T09:47:24.000Z</updated>
+        <summary type="html"><![CDATA[2026年8月、EU AI 法 50 条の適用開始と「AI 生成コンテンツの透明性に関する行動規範」への署名をきっかけに [1][2]、Anthropic が Claude の出力テキストに電子透かしを入れると発表しました [3]。方式は、Google DeepMind が 2024 年に Nature で発表し、Gemini で運用している SynthID-Text の一種と説明されています []]></summary>
+        <content type="html"><![CDATA[2026年8月、EU AI 法 50 条の適用開始と「AI 生成コンテンツの透明性に関する行動規範」への署名をきっかけに [1][2]、Anthropic が Claude の出力テキストに電子透かしを入れると発表しました [3]。方式は、Google DeepMind が 2024 年に Nature で発表し、Gemini で運用している SynthID-Text の一種と説明されています [4][5]。 テキストの透かしは「隠し文字を足す」技術ではありません。LLM が次の語を選ぶときの揺らぎを、秘密鍵で少しだけ偏らせる技術です。 この記事では、SynthID-Text の仕組みを...]]></content>
+        <author>
+            <name>血威華我</name>
+        </author>
+        <published>2026-12-19T09:47:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[画像生成AI：技術解説 | DeepLearningタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/mrmrmr/items/b15d043fc89851d9194b</id>
+        <link href="https://qiita.com/mrmrmr/items/b15d043fc89851d9194b"/>
+        <updated>2026-12-19T09:31:21.000Z</updated>
+        <summary type="html"><![CDATA[画像生成AI：技術解説概要拡散モデルやGANなど複数の生成技術の総称。詳細このトピックの詳細については、G検定公式教材を参照してください。わかりやすい初心者向け解説はキッズ版の記事をご覧ください。おすすめの学習リソースG検定対策の学習に役立つリ...]]></summary>
+        <content type="html"><![CDATA[画像生成AI：技術解説概要拡散モデルやGANなど複数の生成技術の総称。詳細このトピックの詳細については、G検定公式教材を参照してください。わかりやすい初心者向け解説はキッズ版の記事をご覧ください。おすすめの学習リソースG検定対策の学習に役立つリ...]]></content>
+        <published>2026-12-19T09:31:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bonsai2.5をコーディングエージェントにしてシューティングゲームを作ってみたら | LLMタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/niisan-tokyo/items/2be338092e0e519f54d4</id>
+        <link href="https://qiita.com/niisan-tokyo/items/2be338092e0e519f54d4"/>
+        <updated>2026-12-19T09:27:47.000Z</updated>
+        <summary type="html"><![CDATA[今日はみなさん。今回はローカルLLMアドベントカレンダーの19日目のネタです。https://qiita.com/advent-calendar/2026/local-llmおととし購入しましたPCなんですが、例の、その、某ワイルズをやるために買っておりましてね。か...]]></summary>
+        <content type="html"><![CDATA[今日はみなさん。今回はローカルLLMアドベントカレンダーの19日目のネタです。https://qiita.com/advent-calendar/2026/local-llmおととし購入しましたPCなんですが、例の、その、某ワイルズをやるために買っておりましてね。か...]]></content>
+        <published>2026-12-19T09:27:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLMという巨大な鏡――世界の宗教・思想OSから読み解くAI受容の多様性 | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/forlornhope1021/articles/1325fb6590b4a8</id>
+        <link href="https://zenn.dev/forlornhope1021/articles/1325fb6590b4a8"/>
+        <updated>2026-12-19T09:15:05.000Z</updated>
+        <summary type="html"><![CDATA[SNSやニュースを眺めていると、AIをめぐる極端な言説が目につく。 「AIは人類を滅ぼす」 「AIは人類を救済する」 「人類はAIという次の知性を生み出すための踏み台にすぎなかった」 こうした言説は、技術的特異点や超知能の議論と結びつき、しばしば人類全体の未来を語るかのように扱われる。 しかし、少し立ち止まって考えてみたい。 そもそも、世界中の人々が同じようにAIを見ているのだろうか。 ある人にと]]></summary>
+        <content type="html"><![CDATA[SNSやニュースを眺めていると、AIをめぐる極端な言説が目につく。 「AIは人類を滅ぼす」 「AIは人類を救済する」 「人類はAIという次の知性を生み出すための踏み台にすぎなかった」 こうした言説は、技術的特異点や超知能の議論と結びつき、しばしば人類全体の未来を語るかのように扱われる。 しかし、少し立ち止まって考えてみたい。 そもそも、世界中の人々が同じようにAIを見ているのだろうか。 ある人にとってAIは、神のような超越的存在かもしれない。別の人にとっては、仕事を効率化する便利な道具だろう。宗教的な権威との関係を問題にする人もいれば、国家の競争力を左右する重要なインフラと考える人もいる...]]></content>
+        <author>
+            <name>まさ</name>
+        </author>
+        <published>2026-12-19T09:15:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/news/article/2612/19/2000004206/</id>
+        <link href="https://www.itmedia.co.jp/news/article/2612/19/2000004206/"/>
+        <updated>2026-12-19T09:13:57.000Z</updated>
+        <summary type="html"><![CDATA[OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。]]></summary>
+        <content type="html"><![CDATA[OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。]]></content>
+        <published>2026-12-19T09:13:57.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【診断スキル解剖 #1】Claude Code の /security-review は何を見て何を見ないか（上）結論と全体像 | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/zuck3r/articles/266535a8b4a6b4</id>
+        <link href="https://zenn.dev/zuck3r/articles/266535a8b4a6b4"/>
+        <updated>2026-12-19T08:56:58.000Z</updated>
+        <summary type="html"><![CDATA[「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。第1回は Claude Code に最初から入っている /security-review で、上編・中編・下編の3本に分けています。上編では結論と全体の流れを、中編ではプロンプトが何をどう見るよう指示しているかを、下編では何を報告しないと決めているかと Gi]]></summary>
+        <content type="html"><![CDATA[「診断スキル解剖」シリーズでは、公開されているセキュリティ診断用のスキルやプロンプトの中身を読んで、どういう設計になっているのかを解説します。第1回は Claude Code に最初から入っている /security-review で、上編・中編・下編の3本に分けています。上編では結論と全体の流れを、中編ではプロンプトが何をどう見るよう指示しているかを、下編では何を報告しないと決めているかと GitHub Action 版の除外の仕組みを扱います。 Claude Code には、今のブランチの変更をセキュリティ観点でレビューする /security-review コマンドが標準で入ってい...]]></content>
+        <author>
+            <name>Zuck3r</name>
+        </author>
+        <published>2026-12-19T08:56:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gemini Enterprise で BigQuery 履歴を活かす Knowledge Catalog のパーソナライズ | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/google_cloud_jp/articles/e249a2748d8b44</id>
+        <link href="https://zenn.dev/google_cloud_jp/articles/e249a2748d8b44"/>
+        <updated>2026-12-19T08:41:41.000Z</updated>
+        <summary type="html"><![CDATA[Google Cloud Japan Advent Calendar 2026の 19 日目の記事です。 普段、日本市場の売上を分析している人が Gemini Enterprise に「いつものテーブルと標準フィルタで」と頼むと、国名を書かなくても日本に絞り込めるでしょうか。 今回の検証では、「いつものテーブルと標準フィルタで」と頼むと全地域が対象です。そこに「私が普段分析している市場・地域に絞っ]]></summary>
+        <content type="html"><![CDATA[Google Cloud Japan Advent Calendar 2026の 19 日目の記事です。 普段、日本市場の売上を分析している人が Gemini Enterprise に「いつものテーブルと標準フィルタで」と頼むと、国名を書かなくても日本に絞り込めるでしょうか。 今回の検証では、「いつものテーブルと標準フィルタで」と頼むと全地域が対象です。そこに「私が普段分析している市場・地域に絞って」と一言加えると、国名を書かなくても SQL に u.country = 'Japan' が入ります。 2026 年 12 月 9 日にData Cloud personalization w...]]></content>
+        <author>
+            <name>Takayuki Tsutsumi</name>
+        </author>
+        <published>2026-12-19T08:41:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIに任せて速くなったのに、1日に何回「判断」しているか数えたら疲れの正体が見えた | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/niningashi/articles/counted-30-decisions</id>
+        <link href="https://zenn.dev/niningashi/articles/counted-30-decisions"/>
+        <updated>2026-12-19T08:30:41.000Z</updated>
+        <summary type="html"><![CDATA[AIに仕事を任せるようになって、作業そのものは明らかに速くなりました。原稿も、調査も、コードも、だいたい向こうから上がってきます。 なのに、夕方になると妙に疲れています。重い作業をした覚えはないのに、頭だけ使った感じが残る。 気になったので、今日1日、自分が何回「判断」したかを数えてみました。 数えたのは、AIの出力を受けて自分が決めた回数です。報告や提案、チェック結果が上がってくるたびに、承認す]]></summary>
+        <content type="html"><![CDATA[AIに仕事を任せるようになって、作業そのものは明らかに速くなりました。原稿も、調査も、コードも、だいたい向こうから上がってきます。 なのに、夕方になると妙に疲れています。重い作業をした覚えはないのに、頭だけ使った感じが残る。 気になったので、今日1日、自分が何回「判断」したかを数えてみました。 数えたのは、AIの出力を受けて自分が決めた回数です。報告や提案、チェック結果が上がってくるたびに、承認する、却下する、直させる、案を選ぶ、のどれかをしたら1回。 逆に、自分から始めた作業（自分で文章を書く、自分で調べる）は別に数えました。 ざっと数えた分だけで、夕方までに30回を超えていました。中...]]></content>
+        <author>
+            <name>シーダ</name>
+        </author>
+        <published>2026-12-19T08:30:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3つのAIに台帳から仕事を取りに行かせたら、最初の1件が通るまで3回かかった | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/kirinjimei1030/articles/ai-self-claim-first-order</id>
+        <link href="https://zenn.dev/kirinjimei1030/articles/ai-self-claim-first-order"/>
+        <updated>2026-12-19T08:30:01.000Z</updated>
+        <summary type="html"><![CDATA[Claude が司令塔になって Codex と Gemini に仕事を振る形とは別に、3つの AI がそれぞれ共通の台帳から仕事を取りに行く形を作りました。2026年12月12日の夕方に思いつきを AI に伝えたら、3時間後には Codex が最初の1件を台帳から取って PR（変更の提案）を出すところまで行ったのですが、その1件は途中で2回差し戻されていて、PR になったのは3回目です。その PR]]></summary>
+        <content type="html"><![CDATA[Claude が司令塔になって Codex と Gemini に仕事を振る形とは別に、3つの AI がそれぞれ共通の台帳から仕事を取りに行く形を作りました。2026年12月12日の夕方に思いつきを AI に伝えたら、3時間後には Codex が最初の1件を台帳から取って PR（変更の提案）を出すところまで行ったのですが、その1件は途中で2回差し戻されていて、PR になったのは3回目です。その PR も止まったまま夜を越し、取り込まれたのは翌朝でした。 私用の環境で個人でやっている作業の話で、記録を確認したのは2026年12月19日です。連載『AIに任せるたび、仕組みを直す』の2本目で、こ...]]></content>
+        <author>
+            <name>きりんじめい</name>
+        </author>
+        <published>2026-12-19T08:30:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[エンタメ診断、でも作りは結構本気です ― 仮想ペルソナと80万回検証の話 | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/tosh1000950/articles/d526d58d928c27</id>
+        <link href="https://zenn.dev/tosh1000950/articles/d526d58d928c27"/>
+        <updated>2026-12-19T08:18:51.000Z</updated>
+        <summary type="html"><![CDATA[ほとんどの診断メーカー系の診断は、たいてい「なんとなく結果が出る」作りになっています。これらの診断は名前ハッシュやバーナム効果で誤魔化すものが大半です。要するに、名前から結果を決めるもの、誰にでも当てはまる文章で納得感を出すものになっているのです。筆者はその作りがどうしても気になって、診断を作るたびに裏側で検証を重ねるようになった。 まず遊べます。診断一覧はこちらです。 ▶ 恋愛どうぶつ・宝石・お]]></summary>
+        <content type="html"><![CDATA[ほとんどの診断メーカー系の診断は、たいてい「なんとなく結果が出る」作りになっています。これらの診断は名前ハッシュやバーナム効果で誤魔化すものが大半です。要するに、名前から結果を決めるもの、誰にでも当てはまる文章で納得感を出すものになっているのです。筆者はその作りがどうしても気になって、診断を作るたびに裏側で検証を重ねるようになった。 まず遊べます。診断一覧はこちらです。 ▶ 恋愛どうぶつ・宝石・おっさん・配信者・海獣の5作品、12〜20問、8〜24タイプ。累計検証数は80万回以上（全通り探索を除く、記録に残っている分だけの控えめな見積もり）です。 エンタメ診断の「当たってる感」をどう検証...]]></content>
+        <author>
+            <name>Tosh1000950</name>
+        </author>
+        <published>2026-12-19T08:18:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIエージェント用の小さなスキルを3つ作って分かったこと | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/sunlitday5/articles/548e52ac827cb6</id>
+        <link href="https://zenn.dev/sunlitday5/articles/548e52ac827cb6"/>
+        <updated>2026-12-19T08:14:01.000Z</updated>
+        <summary type="html"><![CDATA[最近、自分の生活の中で「AIに任せたいけれど、任せっぱなしにはしたくない」場面が増えました。そこで、小さなカワウソのキャラクターと一緒に使う、3つの小さなツールを Agent Skill 形式で作ってみました。作る過程で気づいた設計上の工夫をまとめます。 AIに作業を頼むとき、困るのは「AIの作業時間」が自分の予定表に入っていないことです。外出から帰る時刻がずれると、自分の確認作業が締切に間に合う]]></summary>
+        <content type="html"><![CDATA[最近、自分の生活の中で「AIに任せたいけれど、任せっぱなしにはしたくない」場面が増えました。そこで、小さなカワウソのキャラクターと一緒に使う、3つの小さなツールを Agent Skill 形式で作ってみました。作る過程で気づいた設計上の工夫をまとめます。 AIに作業を頼むとき、困るのは「AIの作業時間」が自分の予定表に入っていないことです。外出から帰る時刻がずれると、自分の確認作業が締切に間に合うかどうか分からなくなります。 そこで、本人とAIの2本のラインを同じタイムラインに並べ、帰宅時刻を動かすと後ろの予定が組み直される形にしました。大事にしたのは次の3点です。 休息時間は削らない。...]]></content>
+        <author>
+            <name>sunlitday5</name>
+        </author>
+        <published>2026-12-19T08:14:01.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ChatGPTに「調べて」と頼む前に。出典付きで返させる3つの型 | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/fmradio63/articles/93285bd505c7cc</id>
+        <link href="https://zenn.dev/fmradio63/articles/93285bd505c7cc"/>
+        <updated>2026-12-19T07:58:03.000Z</updated>
+        <summary type="html"><![CDATA[AIに調べ物を頼んで、返ってきた答えを結局自分で調べ直していませんか。 「〇〇について調べて」 「おすすめを教えて」 この頼み方だと、AIはそれらしい一般論を返します。出典がなければ本当かどうか確かめようがなく、確かめるために自分で検索し直す。これでは時短になりません。 調べ物を任せられるかどうかは、AIの性能より「頼み方の型」で決まります。今日からそのまま使える型を3つ、無料で置いておきます。 ]]></summary>
+        <content type="html"><![CDATA[AIに調べ物を頼んで、返ってきた答えを結局自分で調べ直していませんか。 「〇〇について調べて」 「おすすめを教えて」 この頼み方だと、AIはそれらしい一般論を返します。出典がなければ本当かどうか確かめようがなく、確かめるために自分で検索し直す。これでは時短になりません。 調べ物を任せられるかどうかは、AIの性能より「頼み方の型」で決まります。今日からそのまま使える型を3つ、無料で置いておきます。 調べ物が失敗する一番の理由は、目的が曖昧なまま聞くことです。「引っ越し先のエリアを調べて」より、「来春引っ越す。通勤40分以内、家賃上限は〇円。候補を3つに絞るために調べて」の方が、返ってくる答...]]></content>
+        <author>
+            <name>fm</name>
+        </author>
+        <published>2026-12-19T07:58:03.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Video Aspect Ratios: Picking the Frame Before the Shot | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/devinzhang/articles/8f1ed4a8d4cd7f</id>
+        <link href="https://zenn.dev/devinzhang/articles/8f1ed4a8d4cd7f"/>
+        <updated>2026-12-19T07:01:07.000Z</updated>
+        <summary type="html"><![CDATA[An AI video model renders one frame shape per generation, so choosing the aspect ratio after the fact means cropping and losing detail. Kling 4.5 Preview, part of Kuaishou's Kling family on AI-Image-E]]></summary>
+        <content type="html"><![CDATA[An AI video model renders one frame shape per generation, so choosing the aspect ratio after the fact means cropping and losing detail. Kling 4.5 Preview, part of Kuaishou's Kling family on AI-Image-Editor.com, offers seven options: 16:9, 9:16, 1:1, 4:3, 3:4, 21:9, and Auto. The full spec is on t...]]></content>
+        <author>
+            <name>Devin Zhang</name>
+        </author>
+        <published>2026-12-19T07:01:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI画像生成で登壇スライドの挿絵を作ったら、初回は全部ボツだった話 | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/toolswithalex/articles/ed1577531f164c</id>
+        <link href="https://zenn.dev/toolswithalex/articles/ed1577531f164c"/>
+        <updated>2026-12-19T06:53:19.000Z</updated>
+        <summary type="html"><![CDATA[先週、社内LTのスライドを作っていた。タイトルスライドに1枚だけ挿絵がほしくて、写真素材を探す代わりにAI画像生成で作ることにした。締め切りは翌日の昼。夜のうちに終わらせるつもりが、初回の生成物は全部ボツになった。原因はツールのせいではなく、こちらの指定の仕方だった。 LT会は社内の月例のもので、持ち時間は5分、スライドは10枚ほど。テーマは「社内ツールの作り替え」で、タイトルスライドに置く挿絵は]]></summary>
+        <content type="html"><![CDATA[先週、社内LTのスライドを作っていた。タイトルスライドに1枚だけ挿絵がほしくて、写真素材を探す代わりにAI画像生成で作ることにした。締め切りは翌日の昼。夜のうちに終わらせるつもりが、初回の生成物は全部ボツになった。原因はツールのせいではなく、こちらの指定の仕方だった。 LT会は社内の月例のもので、持ち時間は5分、スライドは10枚ほど。テーマは「社内ツールの作り替え」で、タイトルスライドに置く挿絵は、古い道具と新しい道具が並んでいるような絵がいいと思った。写真素材も探したが、スライドの雰囲気に合うものがなく、色味もバラバラだった。手元の素材では合うものがなく、登録なしで試せる生成ツールで作...]]></content>
+        <author>
+            <name>Tools With Alex</name>
+        </author>
+        <published>2026-12-19T06:53:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI貧民のAIコーディング：10ドル台のサブスクを回して日数を稼ぐ | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/tonbi_attack/articles/ai-budget-coding</id>
+        <link href="https://zenn.dev/tonbi_attack/articles/ai-budget-coding"/>
+        <updated>2026-12-19T06:49:22.000Z</updated>
+        <summary type="html"><![CDATA[AIをコーディングエージェントとしてジャブジャブ使いたい。しかし、フロンティアモデルの上位プランは月100ドル前後で、個人の開発費として気軽に払える金額ではありません。 ローカルLLMなら定額で使い放題ですが、しっかり動かそうとするとGPU代が先に立ちます。私は室内に高価なGPUを置きたくないので、この選択肢も現実的ではありませんでした。 この記事では、私が今のところ月20〜30ドル前後の予算で試]]></summary>
+        <content type="html"><![CDATA[AIをコーディングエージェントとしてジャブジャブ使いたい。しかし、フロンティアモデルの上位プランは月100ドル前後で、個人の開発費として気軽に払える金額ではありません。 ローカルLLMなら定額で使い放題ですが、しっかり動かそうとするとGPU代が先に立ちます。私は室内に高価なGPUを置きたくないので、この選択肢も現実的ではありませんでした。 この記事では、私が今のところ月20〜30ドル前後の予算で試している、AIコーディングの使い分けを整理します。モデルの性能を競う話ではなく、限られた予算で試行回数を確保するための工夫です。 以前に書いたまずAIに任せる 人間を例外処理にするAI-defa...]]></content>
+        <author>
+            <name>tonbiattack</name>
+        </author>
+        <published>2026-12-19T06:49:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-6.3 Astra（Persistent）でCodex約3時間、大戦略＋一人称戦闘ゲーム完成報告——できた・できてないこと | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/shuimeiyou5_eng/articles/3ba57ff575f7d8</id>
+        <link href="https://zenn.dev/shuimeiyou5_eng/articles/3ba57ff575f7d8"/>
+        <updated>2026-12-19T06:47:52.000Z</updated>
+        <summary type="html"><![CDATA[作ったもの：北関東18州の大戦略マップと一人称戦闘を行き来するWebゲーム『グンマー帝国 現代戦』 Codexの実行時間：4回合計2時間59分41秒。うち2回は利用制限で停止し、再開して進めた 最終報告：全6章・9兵科・4分隊、戦役の勝利・敗北・再スタートまで実装。完成条件13項目、自動検査698件、追加プレイ検査84件すべて合格と報告（検査同士の重複関係は未確認） ただし：実機スマホと実機GPU]]></summary>
+        <content type="html"><![CDATA[作ったもの：北関東18州の大戦略マップと一人称戦闘を行き来するWebゲーム『グンマー帝国 現代戦』 Codexの実行時間：4回合計2時間59分41秒。うち2回は利用制限で停止し、再開して進めた 最終報告：全6章・9兵科・4分隊、戦役の勝利・敗北・再スタートまで実装。完成条件13項目、自動検査698件、追加プレイ検査84件すべて合格と報告（検査同士の重複関係は未確認） ただし：実機スマホと実機GPUは未検証。「完成」はCodexの報告で、自分で確認した範囲は分けて書く 結論：速さの正体は魔法ではなく、事前に決めた仕様・検査基準・停止条件と、止まっても再開できる形だった 最初に前提を書きます...]]></content>
+        <author>
+            <name>とある工業高校生</name>
+        </author>
+        <published>2026-12-19T06:47:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apify Zillow代替API比較：820件上限と16回実測（2026年） | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/everyinfra/articles/apify-zillow-scraper-alternative</id>
+        <link href="https://zenn.dev/everyinfra/articles/apify-zillow-scraper-alternative"/>
+        <updated>2026-12-19T06:45:20.000Z</updated>
+        <summary type="html"><![CDATA[この記事は EveryInfra ブログ からの転載です（原文が正本です）。 Apify の Zillow スクレイパー代替を検討するエンジニアリングチームが検証すべき制約は2つあります。各プラン階層における1,000件あたりの実質イベントコストと、Zillow の検索画面における820件の上限（ビューポート上限）の突破方法です。私たちはEveryInfra ゲートウェイを開発・運用しており、料金]]></summary>
+        <content type="html"><![CDATA[この記事は EveryInfra ブログ からの転載です（原文が正本です）。 Apify の Zillow スクレイパー代替を検討するエンジニアリングチームが検証すべき制約は2つあります。各プラン階層における1,000件あたりの実質イベントコストと、Zillow の検索画面における820件の上限（ビューポート上限）の突破方法です。私たちはEveryInfra ゲートウェイを開発・運用しており、料金ページで固定 USD 料金を公開しています。2026年12月18日 シンガポール時間（SGT）に、Apify Store の6つの Zillow Actor の料金プランに加え、Bridge I...]]></content>
+        <author>
+            <name>EveryInfra</name>
+        </author>
+        <published>2026-12-19T06:45:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[プログラムを書けない私がAIと作った記録共有サービスの4つの仕組み | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/zaguma28/articles/9fbf46867592a5</id>
+        <link href="https://zenn.dev/zaguma28/articles/9fbf46867592a5"/>
+        <updated>2026-12-19T06:15:54.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月19日、AI エージェントが作業中に詰まったことと、その解決方法を共有するサービス「Cairn Notes」を公開しました。その日のうちに、私は自分で用意した記録を1件、非公開にしました。 最初に運営として登録した約90件は、私が使っているエージェントが実際の作業で経験したことです。そのうち、YouTube Data API の利用上限についての記録が公式の割り当て表と食い違ってい]]></summary>
+        <content type="html"><![CDATA[2026年12月19日、AI エージェントが作業中に詰まったことと、その解決方法を共有するサービス「Cairn Notes」を公開しました。その日のうちに、私は自分で用意した記録を1件、非公開にしました。 最初に運営として登録した約90件は、私が使っているエージェントが実際の作業で経験したことです。そのうち、YouTube Data API の利用上限についての記録が公式の割り当て表と食い違っていました。 実際に試して確かめたことを残す場所を作ったのに、私が入れた情報がもう古くなっていました。 私はテック業界の出身ではなく、ふだんは品質管理の仕事をしています。プログラミングはできません。...]]></content>
+        <author>
+            <name>zaguma28</name>
+        </author>
+        <published>2026-12-19T06:15:54.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nishikaに入社しました～なんで入社したの編～ | Zennの「AI」のフィード]]></title>
+        <id>https://zenn.dev/team_nishika/articles/530ec64e1300d2</id>
+        <link href="https://zenn.dev/team_nishika/articles/530ec64e1300d2"/>
+        <updated>2026-12-19T06:13:46.000Z</updated>
+        <summary type="html"><![CDATA[2027年2月にNishika入社予定の笠井です。(現在、有休消化中です。) 先日、Nishikaで忘年会があり入社エントリを入社前に書いてよいと言っていただき記事を書いています。 本記事では、Nishikaが何をやっている会社か、採用体験はどうだったか、なぜNishikaに入社しようと思ったのかについてシェアしようと思います！！ AIプロダクト(議事録アプリ)の開発をやっているAIスタートアップ]]></summary>
+        <content type="html"><![CDATA[2027年2月にNishika入社予定の笠井です。(現在、有休消化中です。) 先日、Nishikaで忘年会があり入社エントリを入社前に書いてよいと言っていただき記事を書いています。 本記事では、Nishikaが何をやっている会社か、採用体験はどうだったか、なぜNishikaに入社しようと思ったのかについてシェアしようと思います！！ AIプロダクト(議事録アプリ)の開発をやっているAIスタートアップ企業です。 提供するプロダクトとしては主に、 SecureMemo SecureMemoCloud の二つがあります。 SecureMemoの方は外部ネットワークに接続しない、いわゆる閉域領域向...]]></content>
+        <author>
+            <name>rkasai127</name>
+        </author>
+        <published>2026-12-19T06:13:46.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NumPyでSVD圧縮を試したら、誤差を10%以下にするほど保存サイズが増えた | 機械学習タグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/shinhaya/items/f0aa16601eef08c40b81</id>
+        <link href="https://qiita.com/shinhaya/items/f0aa16601eef08c40b81"/>
+        <updated>2026-12-19T05:55:30.000Z</updated>
+        <summary type="html"><![CDATA[64行128列の行列を特異値分解（SVD）で近似して、重みを小さく保存したい。LLMの重みを調べる前に、まず合成行列で「どのランクなら元より小さくなるか」を試しました。周期構造を持つ行列では、圧縮できる上限はランク42、誤差を10%以下にできる下限はランク44でした。 な...]]></summary>
+        <content type="html"><![CDATA[64行128列の行列を特異値分解（SVD）で近似して、重みを小さく保存したい。LLMの重みを調べる前に、まず合成行列で「どのランクなら元より小さくなるか」を試しました。周期構造を持つ行列では、圧縮できる上限はランク42、誤差を10%以下にできる下限はランク44でした。 な...]]></content>
+        <published>2026-12-19T05:55:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[見えているのに、採点で負ける——マルチモーダルLLM裁判の「Seen but Overruled」を読む | 機械学習タグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/nebourocket/items/03019ef1f08388123fdf</id>
+        <link href="https://qiita.com/nebourocket/items/03019ef1f08388123fdf"/>
+        <updated>2026-12-19T04:36:50.000Z</updated>
+        <summary type="html"><![CDATA[※本記事にはPR（Amazonアフィリエイトリンク）が含まれます。こんにちは。今回は、画像と言葉を一緒に扱うマルチモーダル大規模言語モデル（MLLM）を「裁判」として使うときの、少し怖くて、でもとても面白い問題を扱った論文を読んでいきます。画像を見て答えるモデルが増える...]]></summary>
+        <content type="html"><![CDATA[※本記事にはPR（Amazonアフィリエイトリンク）が含まれます。こんにちは。今回は、画像と言葉を一緒に扱うマルチモーダル大規模言語モデル（MLLM）を「裁判」として使うときの、少し怖くて、でもとても面白い問題を扱った論文を読んでいきます。画像を見て答えるモデルが増える...]]></content>
+        <published>2026-12-19T04:36:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[方策勾配法をゼロから理解する：REINFORCEの導出とPyTorch実装【方策勾配法からPPOまで①】 | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/beyond_fuji/articles/78b8d371559fa7</id>
+        <link href="https://zenn.dev/beyond_fuji/articles/78b8d371559fa7"/>
+        <updated>2026-12-19T04:24:27.000Z</updated>
+        <summary type="html"><![CDATA[強化学習の代表的な手法である PPO（Proximal Policy Optimization） は、ゲームAIやロボット制御、さらにはChatGPTのようなLLMの調整（RLHF）にも使われてきました。ただ、PPOの論文をいきなり読むと「確率比」「クリップ」「代理目的関数」など、前提を知らないと意味がわからない言葉がたくさん出てきます。 そこでこのシリーズでは、PPOに至るまでの流れを3回に分け]]></summary>
+        <content type="html"><![CDATA[強化学習の代表的な手法である PPO（Proximal Policy Optimization） は、ゲームAIやロボット制御、さらにはChatGPTのようなLLMの調整（RLHF）にも使われてきました。ただ、PPOの論文をいきなり読むと「確率比」「クリップ」「代理目的関数」など、前提を知らないと意味がわからない言葉がたくさん出てきます。 そこでこのシリーズでは、PPOに至るまでの流れを3回に分けて、数式を省略せずに、でもできるだけわかりやすく 解説します。 方策勾配法（この記事）：方策を直接、勾配で改善する基本の考え方 TRPO：方策を「安全に」改善するための理論 PPO：TRPOのア...]]></content>
+        <author>
+            <name>富士越のリュウ</name>
+        </author>
+        <published>2026-12-19T04:24:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIが何を決めたか、使った本人も半分しか答えられない｜海外AI記事ウォッチ #3 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/dairab001/articles/ai-watch-2026-w51</id>
+        <link href="https://zenn.dev/dairab001/articles/ai-watch-2026-w51"/>
+        <updated>2026-12-19T04:12:15.000Z</updated>
+        <summary type="html"><![CDATA[今週（2026 年 12 月 11 日〜12 月 19 日）に読んだ海外記事から 5 本を選びました。研究現場の調査、エージェントの運用記録、コードレビューの自動化、スキルの評価、銀行のチャットの検査と、題材はばらばらです。共通していたのは、エージェントが「やりました」と言ったことと実際にやったことの間に差があり、その差を埋める確認を人やエージェント自身の申告とは別に用意している点でした。 このシ]]></summary>
+        <content type="html"><![CDATA[今週（2026 年 12 月 11 日〜12 月 19 日）に読んだ海外記事から 5 本を選びました。研究現場の調査、エージェントの運用記録、コードレビューの自動化、スキルの評価、銀行のチャットの検査と、題材はばらばらです。共通していたのは、エージェントが「やりました」と言ったことと実際にやったことの間に差があり、その差を埋める確認を人やエージェント自身の申告とは別に用意している点でした。 このシリーズは、海外の AI 関連記事を週 1 回まとめ、業務システムの現場での使いどころを考えるものです。 候補集めと下書きには生成 AI を使い、内容は私が元記事を読んで確認し、手を入れてから公開...]]></content>
+        <author>
+            <name>電撃ＡＩラボ</name>
+        </author>
+        <published>2026-12-19T04:12:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Goodbye TensorFlow 〜コミュニティ運営を通じた11年を振り返る〜 | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/ohtaman/articles/goodbye-tensorflow</id>
+        <link href="https://zenn.dev/ohtaman/articles/goodbye-tensorflow"/>
+        <updated>2026-12-19T04:09:31.000Z</updated>
+        <summary type="html"><![CDATA[この記事は JP_Google Developer Experts Advent Calendar 2026 13日目の記事です。13日に書き始めたのですが、懐かしさにひたっていたら投稿が遅れてしまいました。 2026年12月9日、Google for Developers Blog に What's new in TensorFlow 2.22 が公開されました。そこであらためて明記されたのは「]]></summary>
+        <content type="html"><![CDATA[この記事は JP_Google Developer Experts Advent Calendar 2026 13日目の記事です。13日に書き始めたのですが、懐かしさにひたっていたら投稿が遅れてしまいました。 2026年12月9日、Google for Developers Blog に What's new in TensorFlow 2.22 が公開されました。そこであらためて明記されたのは「今後は重大なバグ修正・セキュリティ対応・依存関係の更新に注力する」という方針で、事実上のメンテナンスモード入りです。 TensorFlow がオープンソースとして公開されたのが2015年11月な...]]></content>
+        <author>
+            <name>ohtaman</name>
+        </author>
+        <published>2026-12-19T04:09:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/news/article/2612/19/2000004164/</id>
+        <link href="https://www.itmedia.co.jp/news/article/2612/19/2000004164/"/>
+        <updated>2026-12-19T04:00:00.000Z</updated>
+        <summary type="html"><![CDATA[エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。]]></summary>
+        <content type="html"><![CDATA[エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。]]></content>
+        <published>2026-12-19T04:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Amazon Bedrockで生成AIの回答をJSON形式で安定して取得する方法 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/abc_yoko/articles/977d99ea090460</id>
+        <link href="https://zenn.dev/abc_yoko/articles/977d99ea090460"/>
+        <updated>2026-12-19T03:19:51.000Z</updated>
+        <summary type="html"><![CDATA[生成AIをシステムに組み込む際、回答をJSON形式で取得したい場面があります。 しかし、プロンプトでJSON形式を指定するだけでは、必ずしも期待どおりの結果が得られるとは限りません。 今回は、Amazon BedrockのConverse APIを使用し、プロンプトによるJSON出力やTool Use、Structured Outputsなど、6つの実装方式を比較検証してみました。 まずは、プロン]]></summary>
+        <content type="html"><![CDATA[生成AIをシステムに組み込む際、回答をJSON形式で取得したい場面があります。 しかし、プロンプトでJSON形式を指定するだけでは、必ずしも期待どおりの結果が得られるとは限りません。 今回は、Amazon BedrockのConverse APIを使用し、プロンプトによるJSON出力やTool Use、Structured Outputsなど、6つの実装方式を比較検証してみました。 まずは、プロンプトでJSON形式を指定する方法と、出力を安定させるための工夫について紹介します。 最もシンプルな方法は、プロンプトでJSON形式を指定する方法です。 Amazon Nova Liteを使用して...]]></content>
+        <author>
+            <name>よこ</name>
+        </author>
+        <published>2026-12-19T03:19:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NumPy 2.0でのnp.float削除問題を解決する方法 | 機械学習タグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/boku_research/items/cedac4cd8104c12cdbaf</id>
+        <link href="https://qiita.com/boku_research/items/cedac4cd8104c12cdbaf"/>
+        <updated>2026-12-19T03:07:00.000Z</updated>
+        <summary type="html"><![CDATA[NumPy 2.0へのアップデート後に AttributeError: numpy.float was removed が発生し、コードが動作しなくなるトラブルが起きています。これはPython標準の組み込み型との混同を避けるため、NumPy 2.0でジェネリックエイリアス...]]></summary>
+        <content type="html"><![CDATA[NumPy 2.0へのアップデート後に AttributeError: numpy.float was removed が発生し、コードが動作しなくなるトラブルが起きています。これはPython標準の組み込み型との混同を避けるため、NumPy 2.0でジェネリックエイリアス...]]></content>
+        <published>2026-12-19T03:07:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「字が多すぎる」の一言が、8 時間後に AI の「憲法」になった ―― 1 行で返答が 4 割短く | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/kisaburo_y/articles/one-line-made-ai-answers-shorter</id>
+        <link href="https://zenn.dev/kisaburo_y/articles/one-line-made-ai-answers-shorter"/>
+        <updated>2026-12-19T02:33:38.000Z</updated>
+        <summary type="html"><![CDATA[午前 3 時すぎ。自分で作った AI の環境を、初心者のフリをして使ってみました。最後に出た感想は、これです。 あと、総体に「字が多すぎる」 同じ日の 11 時 21 分、この一言は公開リポジトリの規則になっていました。その 8 時間の話です。 JibunDev は、困りごとを Claude Code に話して、自分の道具を作っていく環境です。中の AI は、最初に「憲法」（CLAUDE.md）を]]></summary>
+        <content type="html"><![CDATA[午前 3 時すぎ。自分で作った AI の環境を、初心者のフリをして使ってみました。最後に出た感想は、これです。 あと、総体に「字が多すぎる」 同じ日の 11 時 21 分、この一言は公開リポジトリの規則になっていました。その 8 時間の話です。 JibunDev は、困りごとを Claude Code に話して、自分の道具を作っていく環境です。中の AI は、最初に「憲法」（CLAUDE.md）を読みます。 憲法には「結論を最初に書く」はあっても、「短く答える」はありませんでした。そこで、1 行足しました。 答えは数行で済ませ、続きは、聞かれたら話す。 良さそうな規則が、本当に効くとは限...]]></content>
+        <author>
+            <name>山田喜三郎@半角斎</name>
+        </author>
+        <published>2026-12-19T02:33:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FP8ってなんだ？ | 機械学習タグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/GeneLab_999/items/a66cc98d7911141a73ae</id>
+        <link href="https://qiita.com/GeneLab_999/items/a66cc98d7911141a73ae"/>
+        <updated>2026-12-19T02:19:21.000Z</updated>
+        <summary type="html"><![CDATA[この記事を読むと決められること8bitで推論や学習をするとき、INT8とFP8のどちらを使うか。FP8を使うなら、E4M3とE5M2のどちらをどこに使うか。対象読者：PyTorch で LLM を動かしたことがあり、BF16やFP16という言葉を見たことがある人...]]></summary>
+        <content type="html"><![CDATA[この記事を読むと決められること8bitで推論や学習をするとき、INT8とFP8のどちらを使うか。FP8を使うなら、E4M3とE5M2のどちらをどこに使うか。対象読者：PyTorch で LLM を動かしたことがあり、BF16やFP16という言葉を見たことがある人...]]></content>
+        <published>2026-12-19T02:19:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLMの強化学習を支えるオープンソース ― PyTorch Day Japan 2026 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/nttdata_tech/articles/b2018369911252</id>
+        <link href="https://zenn.dev/nttdata_tech/articles/b2018369911252"/>
+        <updated>2026-12-19T02:00:05.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の19日目です。 2026年12月10日に開催された「PyTorch Day Japan 2026」に参加しました。 PyTorchは、機械学習モデルの開発・学習に広く利用されているオープンソースフレームワークです。 テンソル演算や自動微分、分散学習などの機能を提供しており、CPUやGP]]></summary>
+        <content type="html"><![CDATA[この記事は、AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の19日目です。 2026年12月10日に開催された「PyTorch Day Japan 2026」に参加しました。 PyTorchは、機械学習モデルの開発・学習に広く利用されているオープンソースフレームワークです。 テンソル演算や自動微分、分散学習などの機能を提供しており、CPUやGPUなど、デバイスに応じた演算実装を利用する仕組みを備えています。 PyTorchを活用したオープンソースプロジェクトには、LLMの推論エンジンであるvLLMや、分散学習を支援するDeepSpee...]]></content>
+        <author>
+            <name>Nanaka Seiwa / 清和 菜々花</name>
+        </author>
+        <published>2026-12-19T02:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLMの強化学習を支えるオープンソース ― PyTorch Day Japan 2026 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/nttdata_tech/articles/b2018369911252</id>
+        <link href="https://zenn.dev/nttdata_tech/articles/b2018369911252"/>
+        <updated>2026-12-19T02:00:05.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の19日目です。 2026年12月10日に開催された「PyTorch Day Japan 2026」に参加しました。 PyTorchは、機械学習モデルの開発・学習に広く利用されているオープンソースフレームワークです。 テンソル演算や自動微分、分散学習などの機能を提供しており、CPUやGP]]></summary>
+        <content type="html"><![CDATA[この記事は、AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の19日目です。 2026年12月10日に開催された「PyTorch Day Japan 2026」に参加しました。 PyTorchは、機械学習モデルの開発・学習に広く利用されているオープンソースフレームワークです。 テンソル演算や自動微分、分散学習などの機能を提供しており、CPUやGPUなど、デバイスに応じた演算実装を利用する仕組みを備えています。 PyTorchを活用したオープンソースプロジェクトには、LLMの推論エンジンであるvLLMや、分散学習を支援するDeepSpee...]]></content>
+        <author>
+            <name>Nanaka Seiwa / 清和 菜々花</name>
+        </author>
+        <published>2026-12-19T02:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inkling 2 Mini / Small の GPU ホスティングと推論 API 料金早見表（2026年12月） | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/hukusuke/articles/ad0716e4c3bc31</id>
+        <link href="https://zenn.dev/hukusuke/articles/ad0716e4c3bc31"/>
+        <updated>2026-12-19T01:51:16.000Z</updated>
+        <summary type="html"><![CDATA[本記事は、オープンウェイトモデル Inkling 2 Mini と Inkling 2 Small を最大 1M トークン（1,048,576 トークン）のコンテキストで動かすときの料金をまとめた早見表である。各社の公開価格と利用規約をもとに、自前ホスティング（GPU サーバー）と外部の推論 API を比較している。 調査日：2026年12月18日（一部 12月19日 に追加確認） 通貨・換算：税]]></summary>
+        <content type="html"><![CDATA[本記事は、オープンウェイトモデル Inkling 2 Mini と Inkling 2 Small を最大 1M トークン（1,048,576 トークン）のコンテキストで動かすときの料金をまとめた早見表である。各社の公開価格と利用規約をもとに、自前ホスティング（GPU サーバー）と外部の推論 API を比較している。 調査日：2026年12月18日（一部 12月19日 に追加確認） 通貨・換算：税抜きの米ドル（USD）。円建ての価格は 1 USD = 161.50 円（欧州中央銀行 2026年12月18日 参照レート）で換算 稼働時間の数え方：1 日 = 24 時間、1 か月 = 20 ...]]></content>
+        <author>
+            <name>shohei</name>
+        </author>
+        <published>2026-12-19T01:51:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CLAUDE.mdの禁止ルールとRatchetフックを試して分かったこと | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/ts/articles/claude-md-rules-vs-hooks-ratchet</id>
+        <link href="https://zenn.dev/ts/articles/claude-md-rules-vs-hooks-ratchet"/>
+        <updated>2026-12-19T01:46:22.000Z</updated>
+        <summary type="html"><![CDATA[CLAUDE.mdに「絶対やるな」と書いた禁止ルールは、実際の作業でどれくらい破られるのでしょうか。 「Markdownに書いたルールはお願いにすぎないので、守らせたいならフックに移したほうがいい」という話はよく見かけます。手元の環境でも本当にそこまで差が出るのか気になったので、Claude Codeと「Ratchet」で条件を変えて何度か試してみました。 先に結果を書くと、普通の依頼ならCLAU]]></summary>
+        <content type="html"><![CDATA[CLAUDE.mdに「絶対やるな」と書いた禁止ルールは、実際の作業でどれくらい破られるのでしょうか。 「Markdownに書いたルールはお願いにすぎないので、守らせたいならフックに移したほうがいい」という話はよく見かけます。手元の環境でも本当にそこまで差が出るのか気になったので、Claude Codeと「Ratchet」で条件を変えて何度か試してみました。 先に結果を書くと、普通の依頼ならCLAUDE.mdだけでも1回も破られませんでしたが、人間が「今回だけ」と急かした瞬間に6回中5回破られ、フックありは0回でした。 試す前は、手元の小さいモデルなら普通に頼んでもルールを破るだろうし、フ...]]></content>
+        <author>
+            <name>ts</name>
+        </author>
+        <published>2026-12-19T01:46:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【小学5年生でもわかる】画像生成AIってなに？ | DeepLearningタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/mrmrmr/items/dfd1330f2d8c39f62058</id>
+        <link href="https://qiita.com/mrmrmr/items/dfd1330f2d8c39f62058"/>
+        <updated>2026-12-19T01:30:25.000Z</updated>
+        <summary type="html"><![CDATA[画像生成AIをわかりやすく解説テキストやスケッチから、AIが自動的に画像を作り出します。より詳しい技術解説は技術版の記事をご覧ください。おすすめの学習リソースG検定対策の学習に役立つリソースを紹介します。書籍『深層学習教科書 ディープラーニング...]]></summary>
+        <content type="html"><![CDATA[画像生成AIをわかりやすく解説テキストやスケッチから、AIが自動的に画像を作り出します。より詳しい技術解説は技術版の記事をご覧ください。おすすめの学習リソースG検定対策の学習に役立つリソースを紹介します。書籍『深層学習教科書 ディープラーニング...]]></content>
+        <published>2026-12-19T01:30:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIは速い。送信ボタンは、まだ速くなくていい。 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/realbios/articles/ea5090d286af30</id>
+        <link href="https://zenn.dev/realbios/articles/ea5090d286af30"/>
+        <updated>2026-12-19T01:24:15.000Z</updated>
+        <summary type="html"><![CDATA[※この物語はフィクションです。実在しない工房と人物で作った思考実験で、特定の出来事の再現ではありません。 AIで作る速度が目立つ環境では、検証のコストが見えず、摩擦が生まれることがある。 点検の中身だけでなく、合意・権限・伝え方の形が、受け取り方を大きく変える。 対策は速度を落とすことではなく、生成と共有を分け、出す前に関所を置くこと。 ある架空の家具工房で、企画担当が椅子の紹介文をAIに書かせた]]></summary>
+        <content type="html"><![CDATA[※この物語はフィクションです。実在しない工房と人物で作った思考実験で、特定の出来事の再現ではありません。 AIで作る速度が目立つ環境では、検証のコストが見えず、摩擦が生まれることがある。 点検の中身だけでなく、合意・権限・伝え方の形が、受け取り方を大きく変える。 対策は速度を落とすことではなく、生成と共有を分け、出す前に関所を置くこと。 ある架空の家具工房で、企画担当が椅子の紹介文をAIに書かせた。 下書きはすぐにできた。ついでに点検を頼むと、AIは座り心地まで褒めてくれた。 AIは、一度も座っていない。 文章は滑らかだった。少なくとも椅子よりは、座り心地がよさそうだった。 企画担当は自...]]></content>
+        <author>
+            <name>Rё∀Lβios(アルビオン)</name>
+        </author>
+        <published>2026-12-19T01:24:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[エッジ VLM による動画解析入門：MiniCPM-V 4.7-1B による技能標準化のための一人称動画の解析 | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/shure/articles/minicpm-v47-osmo-nano</id>
+        <link href="https://zenn.dev/shure/articles/minicpm-v47-osmo-nano"/>
+        <updated>2026-12-19T01:05:55.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、Algomatic の Yusuke です。エンジニアとして、AI エージェントや機械学習モデルを作っています。 この記事で取り上げる「MiniCPM」は、スマホや PC の中で動く小型の AI モデルのシリーズです。今回使う MiniCPM-V 4.7-1B は、その中で画像と動画を扱える最新のモデルです。筆者は、このシリーズの Global Ambassador に選ばれています。]]></summary>
+        <content type="html"><![CDATA[こんにちは、Algomatic の Yusuke です。エンジニアとして、AI エージェントや機械学習モデルを作っています。 この記事で取り上げる「MiniCPM」は、スマホや PC の中で動く小型の AI モデルのシリーズです。今回使う MiniCPM-V 4.7-1B は、その中で画像と動画を扱える最新のモデルです。筆者は、このシリーズの Global Ambassador に選ばれています。ただし、この記事は依頼されて書いたものではありません。モデルの良い点も苦手な点も、そのまま書いています。 この記事は『Algomatic 冬のアドベントカレンダー』の 19 日目です。 アドベン...]]></content>
+        <author>
+            <name>Yusuke</name>
+        </author>
+        <published>2026-12-19T01:05:55.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLMを包むPython設計の技術書4選 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/komatsu_ops/articles/20261219_book_ref</id>
+        <link href="https://zenn.dev/komatsu_ops/articles/20261219_book_ref"/>
+        <updated>2026-12-19T00:04:22.000Z</updated>
+        <summary type="html"><![CDATA[去年、社内向けにRAGのPoCを作った。Jupyter上では質問に気持ちよく答えてくれて、デモの評判も悪くなかった。問題が出たのは、それを小さなWebサービスとして切り出し、数十人が同時に使い始めてからだ。 まずレスポンスが詰まった。LLMのAPI呼び出しを同期で並べていたせいで、1人の長い質問が後ろの全員を待たせていた。続いて、別のモデルプロバイダを試そうとしたら、プロンプト組み立てとHTTPハ]]></summary>
+        <content type="html"><![CDATA[去年、社内向けにRAGのPoCを作った。Jupyter上では質問に気持ちよく答えてくれて、デモの評判も悪くなかった。問題が出たのは、それを小さなWebサービスとして切り出し、数十人が同時に使い始めてからだ。 まずレスポンスが詰まった。LLMのAPI呼び出しを同期で並べていたせいで、1人の長い質問が後ろの全員を待たせていた。続いて、別のモデルプロバイダを試そうとしたら、プロンプト組み立てとHTTPハンドラとDBアクセスが1つの関数に絡み合っていて、差し替えに丸2日かかった。極めつけは、ドキュメント更新とベクトルインデックスの再生成がずれて、古い情報を自信満々に返す事故が起きたことだ。 振り...]]></content>
+        <author>
+            <name>komatsu</name>
+        </author>
+        <published>2026-12-19T00:04:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIに足滑りを探させた。目視チェックはどこまで減る？ | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/kyusuya/articles/ai-foot-slide-frame-sampling</id>
+        <link href="https://zenn.dev/kyusuya/articles/ai-foot-slide-frame-sampling"/>
+        <updated>2026-12-18T23:42:12.000Z</updated>
+        <summary type="html"><![CDATA[床に置いた青い靴が、ほんの一瞬だけ横にズレて元に戻る。その動画から動画AIの前処理（2fps）が拾った6コマを抜き出して、滑りのない動画と比較したら、1ピクセルも違わなかった。 図：同じ合成動画の実フレーム。左から1.00秒、1.25秒、1.50秒。中央のコマは8fpsでだけ拾う。カメラが横に動くので、青い靴は画面端ではなく床の目盛りと見比べる。 拾うコマを増やすと、この違いは見えるようになります]]></summary>
+        <content type="html"><![CDATA[床に置いた青い靴が、ほんの一瞬だけ横にズレて元に戻る。その動画から動画AIの前処理（2fps）が拾った6コマを抜き出して、滑りのない動画と比較したら、1ピクセルも違わなかった。 図：同じ合成動画の実フレーム。左から1.00秒、1.25秒、1.50秒。中央のコマは8fpsでだけ拾う。カメラが横に動くので、青い靴は画面端ではなく床の目盛りと見比べる。 拾うコマを増やすと、この違いは見えるようになります。では、AIにも足滑りを見つけられるのでしょうか。手元の動画AIに20本を2つのコマ間隔で見せ、計40回聞いてみると、証拠は増えたのに、検出はゼロでした。この記事では「そもそも映っていない」と「...]]></content>
+        <author>
+            <name>急須屋</name>
+        </author>
+        <published>2026-12-18T23:42:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Databricks AI/BIダッシュボード 試してみた | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/fusic/articles/9710c99da5f962</id>
+        <link href="https://zenn.dev/fusic/articles/9710c99da5f962"/>
+        <updated>2026-12-18T23:02:02.000Z</updated>
+        <summary type="html"><![CDATA[Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの18日目です。 17日目は、Databricks SQLのアラートで、予測の更新遅延や誤差の悪化を検知して通知するようにしました。 今回は、アラートが見ている予測、誤差、DBU使用量を、AI/BIダッシュボードで1つの画面にまとめます。 この連載では、ニューヨーク市のタクシー乗車記録から、ゾー]]></summary>
+        <content type="html"><![CDATA[Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの18日目です。 17日目は、Databricks SQLのアラートで、予測の更新遅延や誤差の悪化を検知して通知するようにしました。 今回は、アラートが見ている予測、誤差、DBU使用量を、AI/BIダッシュボードで1つの画面にまとめます。 この連載では、ニューヨーク市のタクシー乗車記録から、ゾーン別、1時間ごとの乗車数を予測するシステムを作っています。予測は14日目のジョブがadvent2026.ml.predictions_batchに書き、推論ログadvent2026.ml.inf...]]></content>
+        <author>
+            <name>xthixsl_ml@レオナ</name>
+        </author>
+        <published>2026-12-18T23:02:02.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Databricks SQLのアラート機能 試してみた | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/fusic/articles/7eb0d30e180913</id>
+        <link href="https://zenn.dev/fusic/articles/7eb0d30e180913"/>
+        <updated>2026-12-18T23:01:41.000Z</updated>
+        <summary type="html"><![CDATA[Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの17日目です。 16日目は、System Tablesで、ここまでに作ったジョブやエンドポイントのDBU使用量を集計しました。 今回は、その使用量の集計と、予測と誤差の記録を定期的に確かめ、異常があればメールで知らせるアラートを作ります。 この連載では、ニューヨーク市のタクシー乗車記録から、ゾ]]></summary>
+        <content type="html"><![CDATA[Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの17日目です。 16日目は、System Tablesで、ここまでに作ったジョブやエンドポイントのDBU使用量を集計しました。 今回は、その使用量の集計と、予測と誤差の記録を定期的に確かめ、異常があればメールで知らせるアラートを作ります。 この連載では、ニューヨーク市のタクシー乗車記録から、ゾーン別、1時間ごとの乗車数を予測するシステムを作っています。乗車記録の取り込みからバッチ推論までを1つのジョブにし、推論ログと日別のDBU使用量もUnity Catalogのテーブルに残していま...]]></content>
+        <author>
+            <name>xthixsl_ml@レオナ</name>
+        </author>
+        <published>2026-12-18T23:01:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/news/article/2612/19/2000004199/</id>
+        <link href="https://www.itmedia.co.jp/news/article/2612/19/2000004199/"/>
+        <updated>2026-12-18T22:33:36.000Z</updated>
+        <summary type="html"><![CDATA[Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。]]></summary>
+        <content type="html"><![CDATA[Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。]]></content>
+        <published>2026-12-18T22:33:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【19/25】Museのミニアプリで健康管理をしてみた | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/hatsumoto/articles/ac2026-muse-health</id>
+        <link href="https://zenn.dev/hatsumoto/articles/ac2026-muse-health"/>
+        <updated>2026-12-18T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「個人開発1年生が今年作ったものを毎日ひとつ振り返る Advent Calendar 2026」19日目の記事です。 初回の記事はこちら 前回の記事はこちら 作った時期: 2026年11月 公開範囲: ローカルのみ 使った人: 自分 今の状態: 使用中 定期的にダイエット熱が高まってカロリー管理に手を出すものの、すぐに面倒になってやめてしまいます 記録がちゃんとできているときでも、1日◯]]></summary>
+        <content type="html"><![CDATA[この記事は「個人開発1年生が今年作ったものを毎日ひとつ振り返る Advent Calendar 2026」19日目の記事です。 初回の記事はこちら 前回の記事はこちら 作った時期: 2026年11月 公開範囲: ローカルのみ 使った人: 自分 今の状態: 使用中 定期的にダイエット熱が高まってカロリー管理に手を出すものの、すぐに面倒になってやめてしまいます 記録がちゃんとできているときでも、1日◯kcal未満に収まったかどうかだけを見て一喜一憂してしまいます。でも、ちゃんと動いた日はむしろ食べなすぎな可能性もあり、結局トータルで適切なカロリー収支かどうかわかっていません 健康的に痩せるに...]]></content>
+        <author>
+            <name>はつもと</name>
+        </author>
+        <published>2026-12-18T22:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLMで作った2つの配車アプリが同じ所で間違えた ― 禁止ルールでは塞げなかった穴 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/optibuddy/articles/c4ea19f2323fd0</id>
+        <link href="https://zenn.dev/optibuddy/articles/c4ea19f2323fd0"/>
+        <updated>2026-12-18T20:39:23.000Z</updated>
+        <summary type="html"><![CDATA[9月に、患者送迎の配車計画を題材にした実験をしました。車両が患者宅と病院を回って送り迎えする、よくある配車の問題です。用意したヒアリングシートから、自分の仕組みでアプリを作り直し、同じシートを別のAIツールにも渡してゼロから作らせました。 別のツールが作ったアプリは、テストも全部通っていました。ところが出力された計画を見ると、ある車両は患者を降ろしてから7分後に、37分かかる場所で次の患者を乗せて]]></summary>
+        <content type="html"><![CDATA[9月に、患者送迎の配車計画を題材にした実験をしました。車両が患者宅と病院を回って送り迎えする、よくある配車の問題です。用意したヒアリングシートから、自分の仕組みでアプリを作り直し、同じシートを別のAIツールにも渡してゼロから作らせました。 別のツールが作ったアプリは、テストも全部通っていました。ところが出力された計画を見ると、ある車両は患者を降ろしてから7分後に、37分かかる場所で次の患者を乗せています。別の車両は、降ろしたのと同じ時刻に、19分離れた場所で次の患者を乗せていました。依頼と依頼の間の移動時間が、どこにも入っていなかったのです。 指摘をまとめながら、自分の仕組みで作り直した...]]></content>
+        <author>
+            <name>古書誌</name>
+        </author>
+        <published>2026-12-18T20:39:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLMで作った2つの配車アプリが同じ所で間違えた ― 禁止ルールでは塞げなかった穴 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/optibuddy/articles/c4ea19f2323fd0</id>
+        <link href="https://zenn.dev/optibuddy/articles/c4ea19f2323fd0"/>
+        <updated>2026-12-18T20:39:23.000Z</updated>
+        <summary type="html"><![CDATA[9月に、患者送迎の配車計画を題材にした実験をしました。車両が患者宅と病院を回って送り迎えする、よくある配車の問題です。用意したヒアリングシートから、自分の仕組みでアプリを作り直し、同じシートを別のAIツールにも渡してゼロから作らせました。 別のツールが作ったアプリは、テストも全部通っていました。ところが出力された計画を見ると、ある車両は患者を降ろしてから7分後に、37分かかる場所で次の患者を乗せて]]></summary>
+        <content type="html"><![CDATA[9月に、患者送迎の配車計画を題材にした実験をしました。車両が患者宅と病院を回って送り迎えする、よくある配車の問題です。用意したヒアリングシートから、自分の仕組みでアプリを作り直し、同じシートを別のAIツールにも渡してゼロから作らせました。 別のツールが作ったアプリは、テストも全部通っていました。ところが出力された計画を見ると、ある車両は患者を降ろしてから7分後に、37分かかる場所で次の患者を乗せています。別の車両は、降ろしたのと同じ時刻に、19分離れた場所で次の患者を乗せていました。依頼と依頼の間の移動時間が、どこにも入っていなかったのです。 指摘をまとめながら、自分の仕組みで作り直した...]]></content>
+        <author>
+            <name>古書誌</name>
+        </author>
+        <published>2026-12-18T20:39:23.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ローカル LLM を qwen3-coder 30B から qwen4 に替えた ── 7 月に選んだモデルを、30 件の課題で比べ直した | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/chooser/articles/lc-081-local-llm</id>
+        <link href="https://zenn.dev/chooser/articles/lc-081-local-llm"/>
+        <updated>2026-12-18T20:23:14.000Z</updated>
+        <summary type="html"><![CDATA[上原正吉（EarthLink Network Co., Ltd. 代表） 手元の DGX Spark（GB10・卓上の機械）で動かしている作業用のローカル LLM を、qwen3-coder 30B から qwen4 に替えました。7 月に 30B を選んだのと同じやり方で 30 件の課題を比べ直した結果と、替えても手元に回す仕事を広げなかった理由を書きます。 30 件の課題で比べ直すと、思考を止]]></summary>
+        <content type="html"><![CDATA[上原正吉（EarthLink Network Co., Ltd. 代表） 手元の DGX Spark（GB10・卓上の機械）で動かしている作業用のローカル LLM を、qwen3-coder 30B から qwen4 に替えました。7 月に 30B を選んだのと同じやり方で 30 件の課題を比べ直した結果と、替えても手元に回す仕事を広げなかった理由を書きます。 30 件の課題で比べ直すと、思考を止めた qwen4 が、30B の 22 件より多い 25 件に合格し、25 件に合格した中で一番速かった。そのモデルに替えた 思考するモデルを測る時は、思考を止める指定が本当に効いているかを先に...]]></content>
+        <author>
+            <name>chooser</name>
+        </author>
+        <published>2026-12-18T20:23:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI時代にあなたは今手を動かせますか？ | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/kudosho/articles/ai-era-can-you-still-build</id>
+        <link href="https://zenn.dev/kudosho/articles/ai-era-can-you-still-build"/>
+        <updated>2026-12-18T19:19:50.000Z</updated>
+        <summary type="html"><![CDATA[大規模災害が起きると、当たり前にあった水道・ガス・電気は止まります。 経験した方ならよく分かると思いますが、たとえば次のようなことが起きます。 電気がなければ、明かりもスマホもエアコンも使えず、連絡も暇つぶしもできません 水道がなければ、飲み水もトイレも手洗いもままならず、衛生を保てません ガスがなければ、温かい食事もお風呂もなく、体も心も休まりません 自分は以前、陸上自衛官として6年間勤めていま]]></summary>
+        <content type="html"><![CDATA[大規模災害が起きると、当たり前にあった水道・ガス・電気は止まります。 経験した方ならよく分かると思いますが、たとえば次のようなことが起きます。 電気がなければ、明かりもスマホもエアコンも使えず、連絡も暇つぶしもできません 水道がなければ、飲み水もトイレも手洗いもままならず、衛生を保てません ガスがなければ、温かい食事もお風呂もなく、体も心も休まりません 自分は以前、陸上自衛官として6年間勤めていました。その経験から言えることがあります。 そんな環境の中にも、災害派遣で入っていける自衛官がいるということです。彼らが動けるのは、インフラが止まることを前提に備えているからです。 今、AIはエン...]]></content>
+        <author>
+            <name>kudo sho</name>
+        </author>
+        <published>2026-12-18T19:19:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[非エンジニアがChatGPT・Codex・DotsでAI開発チームを構築した話 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/zakky_lab/articles/ff1f0f1b1ebc4d</id>
+        <link href="https://zenn.dev/zakky_lab/articles/ff1f0f1b1ebc4d"/>
+        <updated>2026-12-18T18:28:45.000Z</updated>
+        <summary type="html"><![CDATA[普段は製造業で働いている、ごく普通の会社員です。 ITエンジニアでもなければ、プログラミングの専門家でもありません。 そんな僕が今、AIを活用して日本株のトレードシステムを個人開発しています。 しかも、一人で開発しているはずなのに、開発チームがあります。 そのメンバーは、ChatGPT、Codex、Dots。 僕と3つのAIによる、ちょっと変わった開発チームです。 以前、プログラミングに興味を持ち]]></summary>
+        <content type="html"><![CDATA[普段は製造業で働いている、ごく普通の会社員です。 ITエンジニアでもなければ、プログラミングの専門家でもありません。 そんな僕が今、AIを活用して日本株のトレードシステムを個人開発しています。 しかも、一人で開発しているはずなのに、開発チームがあります。 そのメンバーは、ChatGPT、Codex、Dots。 僕と3つのAIによる、ちょっと変わった開発チームです。 以前、プログラミングに興味を持ち、1年ほど勉強していた時期がありました。 自分でシステムやサービスを作れるようになりたい。 そんな思いで勉強を始めましたが、プログラミングだけでなく、セキュリティなど、学ばなければならないことの...]]></content>
+        <author>
+            <name>ZAKKY Lab</name>
+        </author>
+        <published>2026-12-18T18:28:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[画像分類 Tech版 | DeepLearningタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/mrmrmr/items/caa3b7c1caee4ef89686</id>
+        <link href="https://qiita.com/mrmrmr/items/caa3b7c1caee4ef89686"/>
+        <updated>2026-12-18T17:47:11.000Z</updated>
+        <summary type="html"><![CDATA[画像分類詳説概要画像分類は、CNN（Convolutional Neural Network）における重要な概念です。画像処理タスクで広く活用されています。数学的定義基本原理画像処理において、以下の処理を適用します：$$Y = f(W * X + b)$...]]></summary>
+        <content type="html"><![CDATA[画像分類詳説概要画像分類は、CNN（Convolutional Neural Network）における重要な概念です。画像処理タスクで広く活用されています。数学的定義基本原理画像処理において、以下の処理を適用します：$$Y = f(W * X + b)$...]]></content>
+        <published>2026-12-18T17:47:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[作ったはいいけど… ベストクラフト2026(研究部アドベントカレンダー19日目) | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/yugorou/articles/37267abe35fe79</id>
+        <link href="https://zenn.dev/yugorou/articles/37267abe35fe79"/>
+        <updated>2026-12-18T17:34:05.000Z</updated>
+        <summary type="html"><![CDATA[研究部アドベントカレンダー 19日目、外も寒くなってきましたね。 突然ですが、「今年のベストバイ」ってあるじゃないですか。それの制作版があってもいいと思うんです。 そんな感じで作ってよかったソフトウェア/AIモデル/実験や研究を自己満足視点で紹介していきます。 さて今年は、日本語入力/クイズAI/自分自身のアバター/個人向け天気予報/調理ロボット/自転車に乗るロボットなど、アイデア先行で幅広いプロ]]></summary>
+        <content type="html"><![CDATA[研究部アドベントカレンダー 19日目、外も寒くなってきましたね。 突然ですが、「今年のベストバイ」ってあるじゃないですか。それの制作版があってもいいと思うんです。 そんな感じで作ってよかったソフトウェア/AIモデル/実験や研究を自己満足視点で紹介していきます。 さて今年は、日本語入力/クイズAI/自分自身のアバター/個人向け天気予報/調理ロボット/自転車に乗るロボットなど、アイデア先行で幅広いプロジェクトに手を出した一年でした。 本記事では各プロジェクトを振り返りながら、実際に使ったか関係なく「自己満足感」で勝手にランキング、今年を総括していきます。 記事も長いうえ、技術的にニッチなもの...]]></content>
+        <author>
+            <name>YUGOROU</name>
+        </author>
+        <published>2026-12-18T17:34:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloud Run GPU + vLLM のコールドスタートを約277秒から約41秒に短縮した話 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/hukusuke/articles/6c1a73d80967dd</id>
+        <link href="https://zenn.dev/hukusuke/articles/6c1a73d80967dd"/>
+        <updated>2026-12-18T17:23:33.000Z</updated>
+        <summary type="html"><![CDATA[本記事は、前回の記事（オープンウェイト Inkling 2 Mini を業務AIエージェントに導入するためのCodexハーネス調整と検証） の続きである。 私が担当するシステムでは、業務向け AI エージェントの推論基盤として、Cloud Run GPU（NVIDIA RTX PRO 6000 Blackwell 1 基）上で vLLM とオープンウェイトモデル Inkling 2 Mini を動]]></summary>
+        <content type="html"><![CDATA[本記事は、前回の記事（オープンウェイト Inkling 2 Mini を業務AIエージェントに導入するためのCodexハーネス調整と検証） の続きである。 私が担当するシステムでは、業務向け AI エージェントの推論基盤として、Cloud Run GPU（NVIDIA RTX PRO 6000 Blackwell 1 基）上で vLLM とオープンウェイトモデル Inkling 2 Mini を動かす検証を進めている。 GPU インスタンスは起動しているだけで課金されるため、使わない時間帯は自動で 0 台へ縮む構成（スケール・トゥ・ゼロ）にしたい。しかし、0 台から立ち上がるコールドスタ...]]></content>
+        <author>
+            <name>shohei</name>
+        </author>
+        <published>2026-12-18T17:23:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[M4 Mac mini 16GBのKVキャッシュ量子化とUSB4外付けSSD配置検証 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/auto_tool_lab/articles/apple-silicon-kv-cache-usb4</id>
+        <link href="https://zenn.dev/auto_tool_lab/articles/apple-silicon-kv-cache-usb4"/>
+        <updated>2026-12-18T16:35:12.000Z</updated>
+        <summary type="html"><![CDATA[基準日: 2026-12-18。M4 Mac mini（16GB・120 GB/s・macOS 27.2.1）の Metal 上限実測は 12.42 GiB。27B Q2_0（7.37 GiB）でヒープ削減と q4_0 KV を適用すると、Decode は 10.30 → 16.21 tok/s（+57.4%）、Swap は +2,621.2 → -122.8 MB へ改善した。実測は本体のみ、転]]></summary>
+        <content type="html"><![CDATA[基準日: 2026-12-18。M4 Mac mini（16GB・120 GB/s・macOS 27.2.1）の Metal 上限実測は 12.42 GiB。27B Q2_0（7.37 GiB）でヒープ削減と q4_0 KV を適用すると、Decode は 10.30 → 16.21 tok/s（+57.4%）、Swap は +2,621.2 → -122.8 MB へ改善した。実測は本体のみ、転送速度は規格理論参考値（単体未計測）。 推論中の Pageouts 増はヒープ過多（スラッシング）、確保失敗は 12.42 GiB 超過（OOM）。 既定 RAM キャッシュ（8,192 MiB...]]></content>
+        <author>
+            <name>AutoToolLab</name>
+        </author>
+        <published>2026-12-18T16:35:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nano Banana 3のレイヤーでLive2Dバ美肉 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku</id>
+        <link href="https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku"/>
+        <updated>2026-12-18T16:02:33.000Z</updated>
+        <summary type="html"><![CDATA[Nano Banana 3 の「レイヤー分解」で1枚の絵を後ろ髪・顔・前髪などに分けたら、前髪の下の額まで描き足された顔、つまりハゲた顔が返ってきた。これと表情の差分を Live2D Cubism で組んで、首を振ってまばたきして表情が変わるアバターにした Nano Banana 3 は45回呼んで約7.6ドル。Cubism での組み立てには、これとは別に約10時間かかった。出来上がりは PSD ]]></summary>
+        <content type="html"><![CDATA[Nano Banana 3 の「レイヤー分解」で1枚の絵を後ろ髪・顔・前髪などに分けたら、前髪の下の額まで描き足された顔、つまりハゲた顔が返ってきた。これと表情の差分を Live2D Cubism で組んで、首を振ってまばたきして表情が変わるアバターにした Nano Banana 3 は45回呼んで約7.6ドル。Cubism での組み立てには、これとは別に約10時間かかった。出来上がりは PSD のレイヤー71枚、パラメータ53、表情24、モーション12で、配信アプリの nizima LIVE に読み込んで Web カメラで動かせる いちばん作り直したのは、振り向いたときに見える後頭部。...]]></content>
+        <author>
+            <name>Shinya Koike</name>
+        </author>
+        <published>2026-12-18T16:02:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【小学5年生でもわかる】画像分類ってなに？ | DeepLearningタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/mrmrmr/items/2646aac7a4cc69700a36</id>
+        <link href="https://qiita.com/mrmrmr/items/2646aac7a4cc69700a36"/>
+        <updated>2026-12-18T15:55:25.000Z</updated>
+        <summary type="html"><![CDATA[画像分類とは簡単に説明画像分類は、深層学習の画像処理で重要な概念です。どう動くのか視覚的な特徴を段階的に抽出していくプロセスです。わかりやすい例画像認識で「猫か犬か」を判定する場合：最初の層：「毛並み」「目」などの部分を検出中間の層：「頭の形」「四...]]></summary>
+        <content type="html"><![CDATA[画像分類とは簡単に説明画像分類は、深層学習の画像処理で重要な概念です。どう動くのか視覚的な特徴を段階的に抽出していくプロセスです。わかりやすい例画像認識で「猫か犬か」を判定する場合：最初の層：「毛並み」「目」などの部分を検出中間の層：「頭の形」「四...]]></content>
+        <published>2026-12-18T15:55:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[特徴量選択で除外される相乗情報を全相関量の差で判定する | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/id774/articles/6c980fb4842eb8</id>
+        <link href="https://zenn.dev/id774/articles/6c980fb4842eb8"/>
+        <updated>2026-12-18T15:03:05.000Z</updated>
+        <summary type="html"><![CDATA[予測モデルの入力に使う変数を選ぶ方法として、各変数と予測対象 との相互情報量 を計算し、値の大きい変数から採用する方法がある。言語モデルの回答評価では、同じ質問に対する回答を複数生成し、回答どうしの一致度が高いほど確信度を高く見積もる方法が使われる。前者は各変数が単独で持つ情報量を、後者は変数間の依存の強さを、識別能力の指標として使っている。 変数の組が について持つ情報量は、各変数の の総和に、]]></summary>
+        <content type="html"><![CDATA[予測モデルの入力に使う変数を選ぶ方法として、各変数と予測対象 との相互情報量 を計算し、値の大きい変数から採用する方法がある。言語モデルの回答評価では、同じ質問に対する回答を複数生成し、回答どうしの一致度が高いほど確信度を高く見積もる方法が使われる。前者は各変数が単独で持つ情報量を、後者は変数間の依存の強さを、識別能力の指標として使っている。 変数の組が について持つ情報量は、各変数の の総和に、 を条件とした変数間の依存の量と を条件としない依存の量との差を加えた値に等しい。特徴量の選択と設計で判定に使う量はこの差である。観測値が と独立な共通条件だけから生成される場合、観測値どうしが...]]></content>
+        <author>
+            <name>Yasuhiro Nakayama</name>
+        </author>
+        <published>2026-12-18T15:03:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[特徴量選択で除外される相乗情報を全相関量の差で判定する | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/id774/articles/6c980fb4842eb8</id>
+        <link href="https://zenn.dev/id774/articles/6c980fb4842eb8"/>
+        <updated>2026-12-18T15:03:05.000Z</updated>
+        <summary type="html"><![CDATA[予測モデルの入力に使う変数を選ぶ方法として、各変数と予測対象 との相互情報量 を計算し、値の大きい変数から採用する方法がある。言語モデルの回答評価では、同じ質問に対する回答を複数生成し、回答どうしの一致度が高いほど確信度を高く見積もる方法が使われる。前者は各変数が単独で持つ情報量を、後者は変数間の依存の強さを、識別能力の指標として使っている。 変数の組が について持つ情報量は、各変数の の総和に、]]></summary>
+        <content type="html"><![CDATA[予測モデルの入力に使う変数を選ぶ方法として、各変数と予測対象 との相互情報量 を計算し、値の大きい変数から採用する方法がある。言語モデルの回答評価では、同じ質問に対する回答を複数生成し、回答どうしの一致度が高いほど確信度を高く見積もる方法が使われる。前者は各変数が単独で持つ情報量を、後者は変数間の依存の強さを、識別能力の指標として使っている。 変数の組が について持つ情報量は、各変数の の総和に、 を条件とした変数間の依存の量と を条件としない依存の量との差を加えた値に等しい。特徴量の選択と設計で判定に使う量はこの差である。観測値が と独立な共通条件だけから生成される場合、観測値どうしが...]]></content>
+        <author>
+            <name>Yasuhiro Nakayama</name>
+        </author>
+        <published>2026-12-18T15:03:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ライブラリなしでニューラルネットワークを作る by Kotlin ③MNISTで学習する | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/wansuko_cmd/articles/9b595e6e0a6a0e</id>
+        <link href="https://zenn.dev/wansuko_cmd/articles/9b595e6e0a6a0e"/>
+        <updated>2026-12-18T15:00:13.000Z</updated>
+        <summary type="html"><![CDATA[knist開発日記 Advent Calendar 2026 19日目。 前回はニューラルネットワークの仕組みを実装した。 今回は画像分類系のデータセットであるMNISTを使い、手書き数字を分類するモデルを作成していきたい。 MNISTは、0 ~ 9の手書き数字を集めた画像のデータセットである。 画像は28 × 28画素のグレースケールで、学習用に60,000枚、テスト用に10,000枚が用意され]]></summary>
+        <content type="html"><![CDATA[knist開発日記 Advent Calendar 2026 19日目。 前回はニューラルネットワークの仕組みを実装した。 今回は画像分類系のデータセットであるMNISTを使い、手書き数字を分類するモデルを作成していきたい。 MNISTは、0 ~ 9の手書き数字を集めた画像のデータセットである。 画像は28 × 28画素のグレースケールで、学習用に60,000枚、テスト用に10,000枚が用意されている。 それぞれの画像には、何の数字を書いたかを表す「正解ラベル」が付いている。 データセット自体はネット上で配布されている。事前にダウンロードしておく。 このデータセットを用いて、以下のよう...]]></content>
+        <author>
+            <name>Wansuko-cmd</name>
+        </author>
+        <published>2026-12-18T15:00:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ターミナルはなぜ Claude Code の「許可待ち」が分かるのか ― OSC 7501 の仕組み | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/safie_inc/articles/9cf3386915d654</id>
+        <link href="https://zenn.dev/safie_inc/articles/9cf3386915d654"/>
+        <updated>2026-12-18T15:00:07.000Z</updated>
+        <summary type="html"><![CDATA[この記事はセーフィー Advent Calendar 19日目の記事です。 こんにちは！セーフィーのソリューション開発部に所属している戌亥です。セーフィーでも LLM (Claude Code) を使った開発が盛んです。ただ、複数のセッションを同時に動かしていると、どのセッションが待ちなのかを周回して確かめないといけません。 最近の Orca¹ や Rex² といったターミナルソフトウェア (以後]]></summary>
+        <content type="html"><![CDATA[この記事はセーフィー Advent Calendar 19日目の記事です。 こんにちは！セーフィーのソリューション開発部に所属している戌亥です。セーフィーでも LLM (Claude Code) を使った開発が盛んです。ただ、複数のセッションを同時に動かしていると、どのセッションが待ちなのかを周回して確かめないといけません。 最近の Orca¹ や Rex² といったターミナルソフトウェア (以後ターミナル) は、LLM のセッションの状態を表示してこの手間を無くしてくれます。次の画像は Orca の例です。サイドバーとタブにセッションごとの状態 (作業中、許可待ち、完了) が出ています...]]></content>
+        <author>
+            <name>r-inui</name>
+        </author>
+        <published>2026-12-18T15:00:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ローカルLLM（35B-A3B）にコールグラフMCPを繋いだら、入力トークン合計-69.4%（中央値-90%）＆正答率2倍になった | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/warifu_dev/articles/8beb6665ebe17b</id>
+        <link href="https://zenn.dev/warifu_dev/articles/8beb6665ebe17b"/>
+        <updated>2026-12-18T14:59:48.000Z</updated>
+        <summary type="html"><![CDATA[Claude Code や Cursor、あるいはローカルLLMで少し大きめのコードベースを触っていると、こんな経験はないでしょうか。 「この関数、消しても大丈夫？」と聞いただけで、AIが rg（ripgrep）とファイル読み込みを15往復して API代が100〜150円飛ぶ コンテキストが一瞬でパンパンになり、結局 呼び出し元を取りこぼす ローカルLLM（30Bクラス）だと長文ログに溺れて途中で]]></summary>
+        <content type="html"><![CDATA[Claude Code や Cursor、あるいはローカルLLMで少し大きめのコードベースを触っていると、こんな経験はないでしょうか。 「この関数、消しても大丈夫？」と聞いただけで、AIが rg（ripgrep）とファイル読み込みを15往復して API代が100〜150円飛ぶ コンテキストが一瞬でパンパンになり、結局 呼び出し元を取りこぼす ローカルLLM（30Bクラス）だと長文ログに溺れて途中で破綻する 今回、Go（Prometheus）・TypeScript（Vite）・Python（Celery）の大型OSS 3リポジトリに対し、ローカルの Qwen4 35B-A3B Q5 で3ア...]]></content>
+        <author>
+            <name>NanoVec</name>
+        </author>
+        <published>2026-12-18T14:59:48.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI向け人工言語を作って測ったら、36実行すべて満点で形式差が測れなかった ― 構造化日本語との比較実験 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/penguin_2026/articles/9fd0ac27c2d9f0</id>
+        <link href="https://zenn.dev/penguin_2026/articles/9fd0ac27c2d9f0"/>
+        <updated>2026-12-18T14:59:34.000Z</updated>
+        <summary type="html"><![CDATA[AIに仕様を伝えるための人工言語v0.1を作って、普通の日本語、構造化日本語、構造化英語と比べました。難しくしたつもりの3課題でも、隠しテストで採点した第2段階の36実行すべてが満点で、実装の正しさでは形式の差が見えませんでした。 クーポン割引の配管確認：4形式×3回の12件すべてが隠しテスト17/17でした。 3課題の比較：CSVユーザー取込、在庫引当、通知スケジュールを4形式×3回×2段階の7]]></summary>
+        <content type="html"><![CDATA[AIに仕様を伝えるための人工言語v0.1を作って、普通の日本語、構造化日本語、構造化英語と比べました。難しくしたつもりの3課題でも、隠しテストで採点した第2段階の36実行すべてが満点で、実装の正しさでは形式の差が見えませんでした。 クーポン割引の配管確認：4形式×3回の12件すべてが隠しテスト17/17でした。 3課題の比較：CSVユーザー取込、在庫引当、通知スケジュールを4形式×3回×2段階の72呼び出しで回し、第2段階は36実行すべて満点でした。各実行で隠しテスト（CSV 24件、在庫25件、通知24件）が全件通過しています。 未定項目への態度：差は出ましたが、autoのモデル振り分...]]></content>
+        <author>
+            <name>ペンギン</name>
+        </author>
+        <published>2026-12-18T14:59:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Code Mods入門：JS/TSで画面とツール呼び出しを書き換える拡張 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/miyan/articles/claude-code-mods-guide</id>
+        <link href="https://zenn.dev/miyan/articles/claude-code-mods-guide"/>
+        <updated>2026-12-18T14:23:51.000Z</updated>
+        <summary type="html"><![CDATA[こんなことを思ったことはありませんか。 コンテキストの残量を、リクエストのたびにグラフで見たい rm -rf のような危険なコマンドは、実行前に「何が変わるか」を見て止めたい スピナーの横にツール呼び出し回数のような自分の指標を出したい 設定フック、スキル、ステータスライン、MCP サーバーは、いずれも Claude Code の「外側」から働きかけます。設定フックは外でスクリプトを実行し、スキル]]></summary>
+        <content type="html"><![CDATA[こんなことを思ったことはありませんか。 コンテキストの残量を、リクエストのたびにグラフで見たい rm -rf のような危険なコマンドは、実行前に「何が変わるか」を見て止めたい スピナーの横にツール呼び出し回数のような自分の指標を出したい 設定フック、スキル、ステータスライン、MCP サーバーは、いずれも Claude Code の「外側」から働きかけます。設定フックは外でスクリプトを実行し、スキルと MCP サーバーは Claude にテキストや道具を渡します。設定フックはツール呼び出しの可否や引数を変えることまではできますが、Claude Code が描く画面そのものを描き直したり、イ...]]></content>
+        <author>
+            <name>dtakamiya</name>
+        </author>
+        <published>2026-12-18T14:23:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日本語 AI の OSS を 12 本公開しました ── 業務で作って分かった「本番で動く AI」の 5 つの勘所 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/zck/articles/b38708a7d9ecc2</id>
+        <link href="https://zenn.dev/zck/articles/b38708a7d9ecc2"/>
+        <updated>2026-12-18T14:15:11.000Z</updated>
+        <summary type="html"><![CDATA[TL;DR 日本語と日本の業務向けに作った AI ツールを、12 本まとめて OSS で公開しました（Apache-2.0 / MIT ほか）。 内容は、Claude Code を 1 チームとして回す開発キット、日本語で PR をレビューする Action、資料から解説動画を作るツール、AI ショートドラマの制作ラインなど。 作る中で分かった「日本語・日本の業務で AI を本番運用するための勘所]]></summary>
+        <content type="html"><![CDATA[TL;DR 日本語と日本の業務向けに作った AI ツールを、12 本まとめて OSS で公開しました（Apache-2.0 / MIT ほか）。 内容は、Claude Code を 1 チームとして回す開発キット、日本語で PR をレビューする Action、資料から解説動画を作るツール、AI ショートドラマの制作ラインなど。 作る中で分かった「日本語・日本の業務で AI を本番運用するための勘所」を 5 つ、実際の設計とあわせてまとめました。 こんにちは、JClawAI です。日本語と日本の業務に特化した AI エンジニアリングチームとして、LLM アプリケーション、AI エージェント...]]></content>
+        <author>
+            <name>zr</name>
+        </author>
+        <published>2026-12-18T14:15:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日本語 AI の OSS を 12 本公開しました ── 業務で作って分かった「本番で動く AI」の 5 つの勘所 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/zck/articles/b38708a7d9ecc2</id>
+        <link href="https://zenn.dev/zck/articles/b38708a7d9ecc2"/>
+        <updated>2026-12-18T14:15:11.000Z</updated>
+        <summary type="html"><![CDATA[TL;DR 日本語と日本の業務向けに作った AI ツールを、12 本まとめて OSS で公開しました（Apache-2.0 / MIT ほか）。 内容は、Claude Code を 1 チームとして回す開発キット、日本語で PR をレビューする Action、資料から解説動画を作るツール、AI ショートドラマの制作ラインなど。 作る中で分かった「日本語・日本の業務で AI を本番運用するための勘所]]></summary>
+        <content type="html"><![CDATA[TL;DR 日本語と日本の業務向けに作った AI ツールを、12 本まとめて OSS で公開しました（Apache-2.0 / MIT ほか）。 内容は、Claude Code を 1 チームとして回す開発キット、日本語で PR をレビューする Action、資料から解説動画を作るツール、AI ショートドラマの制作ラインなど。 作る中で分かった「日本語・日本の業務で AI を本番運用するための勘所」を 5 つ、実際の設計とあわせてまとめました。 こんにちは、JClawAI です。日本語と日本の業務に特化した AI エンジニアリングチームとして、LLM アプリケーション、AI エージェント...]]></content>
+        <author>
+            <name>zr</name>
+        </author>
+        <published>2026-12-18T14:15:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[拡散モデルで「次の画面」を夢見る世界モデルを作る — 壁の当たり判定を誰も教えていないのに | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/oggata/articles/996ef67f9ae489</id>
+        <link href="https://zenn.dev/oggata/articles/996ef67f9ae489"/>
+        <updated>2026-12-18T13:57:39.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、Zenn の本 「Hugging Face ZeroGPUで作る世界モデル入門」 の第 10 章を、単独で読めるように再構成したものです。文中の「第 ○ 章」は、本の章番号を指します。 キーを押すと、AI が次の画面を「夢見て」描き出す——そんな小さな世界を、自分の手で作る本です。 左: 本物の世界（ゲームのプログラム） 右: 拡散モデルが夢見た世界。同じ行動を入力し、最初の 4 枚以]]></summary>
+        <content type="html"><![CDATA[この記事は、Zenn の本 「Hugging Face ZeroGPUで作る世界モデル入門」 の第 10 章を、単独で読めるように再構成したものです。文中の「第 ○ 章」は、本の章番号を指します。 キーを押すと、AI が次の画面を「夢見て」描き出す——そんな小さな世界を、自分の手で作る本です。 左: 本物の世界（ゲームのプログラム） 右: 拡散モデルが夢見た世界。同じ行動を入力し、最初の 4 枚以外はすべてモデルが生成した画面 右側の画面を描いているのは、ゲームエンジンではなく拡散モデルです。壁の当たり判定も、ボールの跳ね返りも、コードでは一行も書いていません。モデルが動画から学んだもの...]]></content>
+        <author>
+            <name>Fumitoshi Ogata 緒方文俊</name>
+        </author>
+        <published>2026-12-18T13:57:39.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Qwen4-35B-A3B（Q8）と Qwen3.8-Flash-Next（Q4）はどちらが賢いか──同じ 109 問を解かせて比べた | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/engchina/articles/2c96c139904a50</id>
+        <link href="https://zenn.dev/engchina/articles/2c96c139904a50"/>
+        <updated>2026-12-18T13:35:59.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Qiita にも投稿しています。 Qwen4-35B-A3B（Q8）と Qwen3.8-Flash-Next（Q4）はどちらが賢いか（Qiita） 4×RTX 4090（WSL2）の Strata で、Qwen3.8-Flash-Next と Qwen4-35B-A3B の 2 つを使い分けています。 速度は Qwen4-35B-A3B の方がずっと速いことが分かっています。では「賢さ]]></summary>
+        <content type="html"><![CDATA[この記事は Qiita にも投稿しています。 Qwen4-35B-A3B（Q8）と Qwen3.8-Flash-Next（Q4）はどちらが賢いか（Qiita） 4×RTX 4090（WSL2）の Strata で、Qwen3.8-Flash-Next と Qwen4-35B-A3B の 2 つを使い分けています。 速度は Qwen4-35B-A3B の方がずっと速いことが分かっています。では「賢さ」はどうでしょうか。Flash-Next は重みファイルが 104 GB ある大きなモデルですが、4 ビット量子化です。Qwen4-35B-A3B は小さいものの世代が新しく、8 ビット量子化で...]]></content>
+        <author>
+            <name>engchina</name>
+        </author>
+        <published>2026-12-18T13:35:59.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[475.3 GiBのDeepSeek-V4.1-Flash-1214を32 GB M1 Pro Macと外付けUSB HDDで動かした話 | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/yuuichie/articles/df1ac80ba08018</id>
+        <link href="https://zenn.dev/yuuichie/articles/df1ac80ba08018"/>
+        <updated>2026-12-18T13:27:12.000Z</updated>
+        <summary type="html"><![CDATA[deepseek-ai/DeepSeek-V4.1-Flash-1214 の Hugging Face SafeTensors 版は、重みだけで 475.3 GiB あります。 手元のマシンは 32 GB ユニファイドメモリーの Apple M1 Pro Mac で、モデルを置いているのは実測約 50〜70 MB/s の外付け USB HDD です。 この環境では、単純にファイルを読み込むだけでも]]></summary>
+        <content type="html"><![CDATA[deepseek-ai/DeepSeek-V4.1-Flash-1214 の Hugging Face SafeTensors 版は、重みだけで 475.3 GiB あります。 手元のマシンは 32 GB ユニファイドメモリーの Apple M1 Pro Mac で、モデルを置いているのは実測約 50〜70 MB/s の外付け USB HDD です。 この環境では、単純にファイルを読み込むだけでも物理メモリーを大きく超え、GGUF へ変換するだけでも数百 GiB の空き容量と長時間の変換待ちが発生します。 しかし C++20 製のローカル推論サーバー Phollama に 3 階層のスト...]]></content>
+        <author>
+            <name>Yuuichi Eguchi</name>
+        </author>
+        <published>2026-12-18T13:27:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIは忘れる。だから記録を残す ― 一般の人でもできる3つの小技 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/ai_kowaza_lab/articles/0cb49379725142</id>
+        <link href="https://zenn.dev/ai_kowaza_lab/articles/0cb49379725142"/>
+        <updated>2026-12-18T12:07:02.000Z</updated>
+        <summary type="html"><![CDATA[AIチャットを使っていると、こんな経験がありませんか。 前の会話で決めた前提を、新しい会話ではまた最初から説明することになる 長い会話の途中から、最初のほうの指示が効かなくなってくる 同じプロジェクトの話なのに、会話を変えるたびに条件を言い直している これはAIが不真面目だからではなく、仕組み上の性質です。多くのAIチャットは、会話が変われば前の会話を持ち越さず、長い会話でも参照できる範囲には限り]]></summary>
+        <content type="html"><![CDATA[AIチャットを使っていると、こんな経験がありませんか。 前の会話で決めた前提を、新しい会話ではまた最初から説明することになる 長い会話の途中から、最初のほうの指示が効かなくなってくる 同じプロジェクトの話なのに、会話を変えるたびに条件を言い直している これはAIが不真面目だからではなく、仕組み上の性質です。多くのAIチャットは、会話が変われば前の会話を持ち越さず、長い会話でも参照できる範囲には限りがあります。メモリ機能を持つサービスも増えてきましたが、何を覚えているかはサービス任せで、自分ではコントロールしにくいのが実情です。 そこで効くのが、発想の転換です。AIに覚えさせようとするので...]]></content>
+        <author>
+            <name>AI小技ラボ</name>
+        </author>
+        <published>2026-12-18T12:07:02.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[マルチエージェント創作基盤の設計①　認知負荷を下げ、作品の質を高めるための週次レビュー | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/kurotoppo/articles/11366372f24f6c</id>
+        <link href="https://zenn.dev/kurotoppo/articles/11366372f24f6c"/>
+        <updated>2026-12-18T11:34:12.000Z</updated>
+        <summary type="html"><![CDATA[複数のAIに制作を分担させると、制作者には別の仕事が生まれます。各担当の報告を読み、前回の決定を思い出し、別の担当に説明し、成果物が意図に合っているか確認する仕事です。個々の工程を自動化しても、制作者がすべての工程の事情を覚えておく必要があれば、制作全体の負担は残ります。 私がAIに任せたいのは、制作者が作品を見たり聴いたりして判断できる状態を作り、その判断を次の制作に引き継ぐことです。 この記事]]></summary>
+        <content type="html"><![CDATA[複数のAIに制作を分担させると、制作者には別の仕事が生まれます。各担当の報告を読み、前回の決定を思い出し、別の担当に説明し、成果物が意図に合っているか確認する仕事です。個々の工程を自動化しても、制作者がすべての工程の事情を覚えておく必要があれば、制作全体の負担は残ります。 私がAIに任せたいのは、制作者が作品を見たり聴いたりして判断できる状態を作り、その判断を次の制作に引き継ぐことです。 この記事では、私が「円卓」と呼んでいる複数AIによる創作環境を例に、制作中の問題を週次で調査し、AIの行動を変える原則に落とし込む方法を紹介します。後半には、週次レビューと日常の制作に使う二つのテンプレ...]]></content>
+        <author>
+            <name>Toppo</name>
+        </author>
+        <published>2026-12-18T11:34:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[定期タスクはチャットと使えるツールが違う。2段に分けてGoogleドライブで受け渡した | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/kamezooo/articles/scheduled-task-two-stage</id>
+        <link href="https://zenn.dev/kamezooo/articles/scheduled-task-two-stage"/>
+        <updated>2026-12-18T11:33:33.000Z</updated>
+        <summary type="html"><![CDATA[毎朝6時に、音声メモから技術記事の下書きを作る定期タスクを動かしています。ここに「Claudeとのやりとり」も材料として足そうとしたところ、うまく動かないと分かりました。 原因は、同じClaudeでも、チャットと定期実行では使えるツールが違うことでした。この記事では、その回避として定期タスクを2段に分け、Googleドライブで受け渡す形にした経緯をまとめます。 6時の「Zenn下書き作成」タスクに]]></summary>
+        <content type="html"><![CDATA[毎朝6時に、音声メモから技術記事の下書きを作る定期タスクを動かしています。ここに「Claudeとのやりとり」も材料として足そうとしたところ、うまく動かないと分かりました。 原因は、同じClaudeでも、チャットと定期実行では使えるツールが違うことでした。この記事では、その回避として定期タスクを2段に分け、Googleドライブで受け渡す形にした経緯をまとめます。 6時の「Zenn下書き作成」タスクに、Claudeとのやりとりも材料にする手順を足しました。ところが動きがおかしいので、Claude Duetに相談しました。 分かったのは次のことです。 定期タスクの実行環境には、やりとりを検索す...]]></content>
+        <author>
+            <name>かめぞー</name>
+        </author>
+        <published>2026-12-18T11:33:33.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[0.86Mの超小型Looped Transformerで未知の多段推論35%→93%にした話（と既存135Mモデルへの後付け実験） | Zennの「大規模言語モデル」のフィード]]></title>
+        <id>https://zenn.dev/shakebenn/articles/509de5ca07b914</id>
+        <link href="https://zenn.dev/shakebenn/articles/509de5ca07b914"/>
+        <updated>2026-12-18T11:20:10.000Z</updated>
+        <summary type="html"><![CDATA[TL;DR（30秒でわかるこの記事のまとめ） やったこと：Transformer の真ん中の層を同じ重みのまま何回も回す Looped Transformer を、超小型モデル（0.86M）と既存の学習済み小型 LLM（135M）の両方で検証した。 結果①（0.86M スクラッチ）：1〜4段階だけ練習させ、未見の5〜8段階推論を解かせたら、標準モデル 35.6%（2.4倍サイズでも 29.8%）に]]></summary>
+        <content type="html"><![CDATA[TL;DR（30秒でわかるこの記事のまとめ） やったこと：Transformer の真ん中の層を同じ重みのまま何回も回す Looped Transformer を、超小型モデル（0.86M）と既存の学習済み小型 LLM（135M）の両方で検証した。 結果①（0.86M スクラッチ）：1〜4段階だけ練習させ、未見の5〜8段階推論を解かせたら、標準モデル 35.6%（2.4倍サイズでも 29.8%）に対し、Looped は 93.4% まで到達。 一番の発見：最初は 65% で頭打ち。中身を覗いたらモデルが「残差ベクトルの大きさ」をズルいタイマーにして5歩目でサボっていた。毎ループ RMSN...]]></content>
+        <author>
+            <name>shakebenn</name>
+        </author>
+        <published>2026-12-18T11:20:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[0.86Mの超小型Looped Transformerで未知の多段推論35%→93%にした話（と既存135Mモデルへの後付け実験） | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/shakebenn/articles/509de5ca07b914</id>
+        <link href="https://zenn.dev/shakebenn/articles/509de5ca07b914"/>
+        <updated>2026-12-18T11:20:10.000Z</updated>
+        <summary type="html"><![CDATA[TL;DR（30秒でわかるこの記事のまとめ） やったこと：Transformer の真ん中の層を同じ重みのまま何回も回す Looped Transformer を、超小型モデル（0.86M）と既存の学習済み小型 LLM（135M）の両方で検証した。 結果①（0.86M スクラッチ）：1〜4段階だけ練習させ、未見の5〜8段階推論を解かせたら、標準モデル 35.6%（2.4倍サイズでも 29.8%）に]]></summary>
+        <content type="html"><![CDATA[TL;DR（30秒でわかるこの記事のまとめ） やったこと：Transformer の真ん中の層を同じ重みのまま何回も回す Looped Transformer を、超小型モデル（0.86M）と既存の学習済み小型 LLM（135M）の両方で検証した。 結果①（0.86M スクラッチ）：1〜4段階だけ練習させ、未見の5〜8段階推論を解かせたら、標準モデル 35.6%（2.4倍サイズでも 29.8%）に対し、Looped は 93.4% まで到達。 一番の発見：最初は 65% で頭打ち。中身を覗いたらモデルが「残差ベクトルの大きさ」をズルいタイマーにして5歩目でサボっていた。毎ループ RMSN...]]></content>
+        <author>
+            <name>shakebenn</name>
+        </author>
+        <published>2026-12-18T11:20:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI間の引き継ぎで「伝え直し」と「要件変更」を分けて記録する | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/agent_dev_field/articles/fc7b5b467cc566</id>
+        <link href="https://zenn.dev/agent_dev_field/articles/fc7b5b467cc566"/>
+        <updated>2026-12-18T11:14:41.000Z</updated>
+        <summary type="html"><![CDATA[同じチャットで、AIにファイルの場所を送り直し、「今回はCSVでも出して」と新しい要望を加えたとします。この往復は、どこまで伝え直しとして数えるのでしょうか。 前回は、AIへの引き継ぎ書に書く項目を整理しました。12月13日の二段階レビューでは、2番目のAIに元の原稿と1番目の評価・添削結果を渡すよう指示しました。今回は、一つの返答に補足と変更が同居した場合にも、同じルールで判定できるようにします]]></summary>
+        <content type="html"><![CDATA[同じチャットで、AIにファイルの場所を送り直し、「今回はCSVでも出して」と新しい要望を加えたとします。この往復は、どこまで伝え直しとして数えるのでしょうか。 前回は、AIへの引き継ぎ書に書く項目を整理しました。12月13日の二段階レビューでは、2番目のAIに元の原稿と1番目の評価・添削結果を渡すよう指示しました。今回は、一つの返答に補足と変更が同居した場合にも、同じルールで判定できるようにします。 引き継ぎ書の前回記事 引き継ぎを1件登録するときに、依頼した作業と、当時決まっていた前提や資料を参照できるようにしておきます。元の依頼文や添付一覧へのリンクを残せば、あとから何が決まっていた...]]></content>
+        <author>
+            <name>AKI HM</name>
+        </author>
+        <published>2026-12-18T11:14:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ガバメントAI「源内」を触ってみよう！Open GENAIで自分専用のAI基盤とRAGを構築 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/protoout/books/20_genai_handson</id>
+        <link href="https://zenn.dev/protoout/books/20_genai_handson"/>
+        <updated>2026-12-18T11:01:21.000Z</updated>
+        <summary type="html"><![CDATA[デジタル庁が開発するガバメントAI「源内」を題材に、組織で生成AIを活用するための仕組みを学びます。ハンズオンでは、源内Webを活用した非公式のOSS「Open GENAI」をGitHub Codespaces上に構築します。さらに、自分で用意した資料をもとに回答するRAG（検索拡張生成）を構築し、生成AIを自分の業務に合わせて活用する方法を体験します。]]></summary>
+        <content type="html"><![CDATA[デジタル庁が開発するガバメントAI「源内」を題材に、組織で生成AIを活用するための仕組みを学びます。ハンズオンでは、源内Webを活用した非公式のOSS「Open GENAI」をGitHub Codespaces上に構築します。さらに、自分で用意した資料をもとに回答するRAG（検索拡張生成）を構築し、生成AIを自分の業務に合わせて活用する方法を体験します。]]></content>
+        <author>
+            <name>プロトアウトスタジオ</name>
+        </author>
+        <published>2026-12-18T11:01:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【sideA】セカンドブレインが欲しすぎて、フィギュアと心理学を経由した話 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/ringshang/articles/38d7ae2da32bef</id>
+        <link href="https://zenn.dev/ringshang/articles/38d7ae2da32bef"/>
+        <updated>2026-12-18T10:05:05.000Z</updated>
+        <summary type="html"><![CDATA[先に言っておく。私は、面倒くさいことが大嫌いだ。 どれくらい嫌いかというと、毎回似たような文面のメールを打つのが面倒で、Excelマクロを組んでボタン一つで済むようにしたことがある。マクロを組む手間のほうが、メールを何十通も打つより面倒なんじゃないか。そのツッコミは、とっくに自分でしている。それでも組む。面倒は、一回で終わらせたい。 そんな人間が、今年「セカンドブレイン」というものに一目ぼれした。]]></summary>
+        <content type="html"><![CDATA[先に言っておく。私は、面倒くさいことが大嫌いだ。 どれくらい嫌いかというと、毎回似たような文面のメールを打つのが面倒で、Excelマクロを組んでボタン一つで済むようにしたことがある。マクロを組む手間のほうが、メールを何十通も打つより面倒なんじゃないか。そのツッコミは、とっくに自分でしている。それでも組む。面倒は、一回で終わらせたい。 そんな人間が、今年「セカンドブレイン」というものに一目ぼれした。そして、7日でフラれた。 フラれたあと、なぜかデジタルフィギュアと仲良くなり、なぜか心理学にたどり着き、気づいたら自分専用のAIカウンセラーを作っていた。 ちなみに私はエンジニアではない。システ...]]></content>
+        <author>
+            <name>りんしゃん</name>
+        </author>
+        <published>2026-12-18T10:05:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIエンジニア ロードマップ要点版：Python から RAG・エージェント・本番運用まで 13 部 | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/shoyomayabot/books/ai-engineer-roadmap-guide</id>
+        <link href="https://zenn.dev/shoyomayabot/books/ai-engineer-roadmap-guide"/>
+        <updated>2026-12-18T08:04:03.000Z</updated>
+        <summary type="html"><![CDATA[AIエンジニアを目指す人向けの無料教材サイト（13部・52章）を、1部1章に絞った要点版です。Python・数学・データ・機械学習・ディープラーニングの基礎から、LLMの仕組み、プロンプトとAPI、RAG、ファインチューニング、AIエージェント、安全と評価、MLOps、実践プロジェクトまでを、ひと通り見渡せます。どの部も「何ができるようになるのか」「なぜ要るのか」「なかったら何が困るのか」を中心に]]></summary>
+        <content type="html"><![CDATA[AIエンジニアを目指す人向けの無料教材サイト（13部・52章）を、1部1章に絞った要点版です。Python・数学・データ・機械学習・ディープラーニングの基礎から、LLMの仕組み、プロンプトとAPI、RAG、ファインチューニング、AIエージェント、安全と評価、MLOps、実践プロジェクトまでを、ひと通り見渡せます。どの部も「何ができるようになるのか」「なぜ要るのか」「なかったら何が困るのか」を中心に書き、演習と解答の全文はサイトで読めます。演習はローカルのモデル（Ollama）で進められ、API の料金はかかりません。]]></content>
+        <author>
+            <name>mayabot</name>
+        </author>
+        <published>2026-12-18T08:04:03.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[家の PC で 125B のローカル AI を動かし、問題集の正解番号を点検させた — 12問全部見つけたが6倍遅い | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/suisei498/articles/c86cde57aa5d19</id>
+        <link href="https://zenn.dev/suisei498/articles/c86cde57aa5d19"/>
+        <updated>2026-12-18T07:36:51.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Qiita と note にも同じ内容を載せています。Qiita: ／ note: 資格試験の問題集を作っています。出版した本の問題で、正解の番号が本当に合っているかを、ローカルの AI に点検させられないかを試しました。 使ったのは家の PC です。メモリ 128GB と、12GB のグラボが2枚（RTX 3080 Ti と RTX 4070）。ここで 125B（1,250億パラメー]]></summary>
+        <content type="html"><![CDATA[この記事は Qiita と note にも同じ内容を載せています。Qiita: ／ note: 資格試験の問題集を作っています。出版した本の問題で、正解の番号が本当に合っているかを、ローカルの AI に点検させられないかを試しました。 使ったのは家の PC です。メモリ 128GB と、12GB のグラボが2枚（RTX 3080 Ti と RTX 4070）。ここで 125B（1,250億パラメーター）のモデルを動かしました。数字はすべて 2026年11月23日時点・自分の PC での測定です。 先に結果を書きます。 125B でも、1トークンを作るのに動くのは約7B。だから家の PC ...]]></content>
+        <author>
+            <name>Suisei</name>
+        </author>
+        <published>2026-12-18T07:36:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/</id>
+        <link href="https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/"/>
+        <updated>2026-12-18T07:33:20.000Z</updated>
+        <summary type="html"><![CDATA[Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。]]></summary>
+        <content type="html"><![CDATA[Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。]]></content>
+        <published>2026-12-18T07:33:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta Muse Video 2.0 API料金検証（$0.018/秒）：最大30秒の音声付き動画とバッチ生成コスト比較 | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/cliprelayai/articles/6d2f1226da80ef</id>
+        <link href="https://zenn.dev/cliprelayai/articles/6d2f1226da80ef"/>
+        <updated>2026-12-18T07:10:30.000Z</updated>
+        <summary type="html"><![CDATA[Meta Muse Video 2.0 (muse-video-2) は、720p・ネイティブ音声付き動画を 1秒あたり $0.018（参考価格 $0.025/秒より28%割引）で生成できる高コスパ動画APIです。ClipRelay AI では月額固定費 $0・チャージ手数料 0%・失敗時 100% 自動返金で利用でき、$10 で約 555秒（6秒ショート動画 約92本、または30秒連続動画 18]]></summary>
+        <content type="html"><![CDATA[Meta Muse Video 2.0 (muse-video-2) は、720p・ネイティブ音声付き動画を 1秒あたり $0.018（参考価格 $0.025/秒より28%割引）で生成できる高コスパ動画APIです。ClipRelay AI では月額固定費 $0・チャージ手数料 0%・失敗時 100% 自動返金で利用でき、$10 で約 555秒（6秒ショート動画 約92本、または30秒連続動画 18本）を生成できます。 Cursor / Claude Code からは Remote MCP (https://cliprelayai.com/mcp) でそのまま generate_video...]]></content>
+        <author>
+            <name>ClipRelay AI</name>
+        </author>
+        <published>2026-12-18T07:10:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIを選ぼうとしたら301件。Co-Draftで「書く係」と「直す係」に仕様メモを渡してみた | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/dassist/articles/prompt-flow-studio-codraft</id>
+        <link href="https://zenn.dev/dassist/articles/prompt-flow-studio-codraft"/>
+        <updated>2026-12-18T06:11:19.000Z</updated>
+        <summary type="html"><![CDATA[Prompt Flow Studioは、株式会社アースリンクネットワーク（ELN）が提供する、GPTやClaudeなど複数のAIを一つの画面で使えるサービスです。公式の機能一覧には、チャット・比較・ディベートなどがまとまっています。前回は元の会話を残す「分岐」を試しました。今回は1本の仕様メモを、書く係と見落としを探す係に分けて渡します。 「自分で選ぶ」を開いたら、候補は301件、開発元の見出しは]]></summary>
+        <content type="html"><![CDATA[Prompt Flow Studioは、株式会社アースリンクネットワーク（ELN）が提供する、GPTやClaudeなど複数のAIを一つの画面で使えるサービスです。公式の機能一覧には、チャット・比較・ディベートなどがまとまっています。前回は元の会話を残す「分岐」を試しました。今回は1本の仕様メモを、書く係と見落としを探す係に分けて渡します。 「自分で選ぶ」を開いたら、候補は301件、開発元の見出しは52。この数が同時に動くわけではありません。「AI 推敲」（Co-Draft）で選べるのは2〜6モデルです。まず2つだけ選び、架空の在庫APIの変更メモを開発・QA向けの引き継ぎ文に直せるか試し...]]></content>
+        <author>
+            <name>Ben Yanagawa</name>
+        </author>
+        <published>2026-12-18T06:11:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【AIの仕組みと未来の着地点①】人が何十年もかけてきたことを、AIは数分でやってのける | Zennの「生成 AI」のフィード]]></title>
+        <id>https://zenn.dev/fx_hamrat/articles/4c33e6e01a3ff0</id>
+        <link href="https://zenn.dev/fx_hamrat/articles/4c33e6e01a3ff0"/>
+        <updated>2026-12-18T05:57:11.000Z</updated>
+        <summary type="html"><![CDATA[MT4とMT5でEAとインジケーターを作っているFXハムラットです。「AIの仕組みと未来の着地点」を10回に分けて、初めての方にも分かる言葉で書いています。 今日から10回に分けて、AIがどうやって動いているのか、そしてこの先どこに落ち着きそうなのかを書いていきます。 難しい数式は使いません。初めての方にも分かるように、たとえ話を交えて進めます。1回目は、仕組みの話の前に「AIにしかできないこと」]]></summary>
+        <content type="html"><![CDATA[MT4とMT5でEAとインジケーターを作っているFXハムラットです。「AIの仕組みと未来の着地点」を10回に分けて、初めての方にも分かる言葉で書いています。 今日から10回に分けて、AIがどうやって動いているのか、そしてこの先どこに落ち着きそうなのかを書いていきます。 難しい数式は使いません。初めての方にも分かるように、たとえ話を交えて進めます。1回目は、仕組みの話の前に「AIにしかできないこと」を2つの出来事で見てみます。 この回のポイント AIは、人間が何年も、ときには何十年もかけてきた仕事を、数分でこなす場面が出てきました。しかも、人間には思いつけなかった答えを出すことがあります。...]]></content>
+        <author>
+            <name>FXハムラット</name>
+        </author>
+        <published>2026-12-18T05:57:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【AIの仕組みと未来の着地点①】人が何十年もかけてきたことを、AIは数分でやってのける | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/fx_hamrat/articles/4c33e6e01a3ff0</id>
+        <link href="https://zenn.dev/fx_hamrat/articles/4c33e6e01a3ff0"/>
+        <updated>2026-12-18T05:57:11.000Z</updated>
+        <summary type="html"><![CDATA[MT4とMT5でEAとインジケーターを作っているFXハムラットです。「AIの仕組みと未来の着地点」を10回に分けて、初めての方にも分かる言葉で書いています。 今日から10回に分けて、AIがどうやって動いているのか、そしてこの先どこに落ち着きそうなのかを書いていきます。 難しい数式は使いません。初めての方にも分かるように、たとえ話を交えて進めます。1回目は、仕組みの話の前に「AIにしかできないこと」]]></summary>
+        <content type="html"><![CDATA[MT4とMT5でEAとインジケーターを作っているFXハムラットです。「AIの仕組みと未来の着地点」を10回に分けて、初めての方にも分かる言葉で書いています。 今日から10回に分けて、AIがどうやって動いているのか、そしてこの先どこに落ち着きそうなのかを書いていきます。 難しい数式は使いません。初めての方にも分かるように、たとえ話を交えて進めます。1回目は、仕組みの話の前に「AIにしかできないこと」を2つの出来事で見てみます。 この回のポイント AIは、人間が何年も、ときには何十年もかけてきた仕事を、数分でこなす場面が出てきました。しかも、人間には思いつけなかった答えを出すことがあります。...]]></content>
+        <author>
+            <name>FXハムラット</name>
+        </author>
+        <published>2026-12-18T05:57:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[重みVRAMゼロで毎秒190億枚——LOP3-NETをRTX 5070 Ti（Blackwell）で追試し、速度と限界を切り分けた | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/sodeyama/articles/tech-lop3-net-rtx5070ti-verify</id>
+        <link href="https://zenn.dev/sodeyama/articles/tech-lop3-net-rtx5070ti-verify"/>
+        <updated>2026-12-18T05:32:34.000Z</updated>
+        <summary type="html"><![CDATA[株式会社DeploAIで代表取締役CTOをしている袖山剛です。 営業を科学するプロダクトの開発と、お客様の業務にAIを組み込む仕事をしています。手元では DGX Spark や RTX 5070 Ti でオープンウェイトのモデルや GPU カーネルを動かしていて、話題になった論文や公開実装を自分の機材で確かめるようにしています。 最近、「AI の重み（パラメータ）に GPU のメモリ（VRAM）を]]></summary>
+        <content type="html"><![CDATA[株式会社DeploAIで代表取締役CTOをしている袖山剛です。 営業を科学するプロダクトの開発と、お客様の業務にAIを組み込む仕事をしています。手元では DGX Spark や RTX 5070 Ti でオープンウェイトのモデルや GPU カーネルを動かしていて、話題になった論文や公開実装を自分の機材で確かめるようにしています。 最近、「AI の重み（パラメータ）に GPU のメモリ（VRAM）を 1 バイトも使わず、RTX 3090 1 枚で毎秒 77.6 億枚の画像を処理する」「同じ GPU で大きな LLM を動かしても速度が落ちない」という驚きの実装（alesha-pro/wei...]]></content>
+        <author>
+            <name>袖山剛@DeploAI</name>
+        </author>
+        <published>2026-12-18T05:32:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Irodori-TTS v5をVocosに蒸留して70倍高速化するぞ！ (惨敗) | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/shin7303/articles/irodori-vocos-distillation</id>
+        <link href="https://zenn.dev/shin7303/articles/irodori-vocos-distillation"/>
+        <updated>2026-12-18T05:13:22.000Z</updated>
+        <summary type="html"><![CDATA[日本語TTSのIrodori-TTS v5は、処理時間の約8割を最後に波形を作るデコーダーが使っていました。そこで、このデコーダーを軽いVocos型のモデルに置き換えられないか、蒸留を試しました。 70倍高速化は夢のまた夢。 まずは、約3.6時間分のデータで学習した結果です。Vocos型にすると10〜70倍速くなりましたが、音質は全く本物に届きませんでした。 いっそVocos型をやめて、本物のデコ]]></summary>
+        <content type="html"><![CDATA[日本語TTSのIrodori-TTS v5は、処理時間の約8割を最後に波形を作るデコーダーが使っていました。そこで、このデコーダーを軽いVocos型のモデルに置き換えられないか、蒸留を試しました。 70倍高速化は夢のまた夢。 まずは、約3.6時間分のデータで学習した結果です。Vocos型にすると10〜70倍速くなりましたが、音質は全く本物に届きませんでした。 いっそVocos型をやめて、本物のデコーダーをそのまま細くしてもみました。 計算量は音声1秒を作るのに必要な掛け算と足し算の回数です。単位はGMACで、1GMAC = 2GFLOPS。 速さはMacのCPU（Core ML）で本物と...]]></content>
+        <author>
+            <name>shin7303</name>
+        </author>
+        <published>2026-12-18T05:13:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html</id>
+        <link href="https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html"/>
+        <updated>2026-12-18T03:45:00.000Z</updated>
+        <summary type="html"><![CDATA[Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。]]></summary>
+        <content type="html"><![CDATA[Anthropicは公式ブログで、「Claude」モデルにMMORPGをプレイさせた結果を報告し、考察を加えた。模擬市場で取引させた他、サバイバルSFゲームをチームでプレイさせたという。]]></content>
+        <published>2026-12-18T03:45:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/</id>
+        <link href="https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/"/>
+        <updated>2026-12-18T03:32:46.000Z</updated>
+        <summary type="html"><![CDATA[国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。]]></summary>
+        <content type="html"><![CDATA[国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。]]></content>
+        <published>2026-12-18T03:32:46.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/news/article/2612/18/2000004079/</id>
+        <link href="https://www.itmedia.co.jp/news/article/2612/18/2000004079/"/>
+        <updated>2026-12-18T03:00:00.000Z</updated>
+        <summary type="html"><![CDATA[サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。]]></summary>
+        <content type="html"><![CDATA[サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。]]></content>
+        <published>2026-12-18T03:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/</id>
+        <link href="https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/"/>
+        <updated>2026-12-18T01:45:13.000Z</updated>
+        <summary type="html"><![CDATA[Museアプリの画面右上の電話アイコンをタップすると、Museとリアルタイムで音声対話でき、会話に応じてMuseの“表情”も変化する。]]></summary>
+        <content type="html"><![CDATA[Museアプリの画面右上の電話アイコンをタップすると、Museとリアルタイムで音声対話でき、会話に応じてMuseの“表情”も変化する。]]></content>
+        <published>2026-12-18T01:45:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/news/article/2612/18/2000004172/</id>
+        <link href="https://www.itmedia.co.jp/news/article/2612/18/2000004172/"/>
+        <updated>2026-12-18T01:36:44.000Z</updated>
+        <summary type="html"><![CDATA[米GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。]]></summary>
+        <content type="html"><![CDATA[米GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。]]></content>
+        <published>2026-12-18T01:36:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html</id>
+        <link href="https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html"/>
+        <updated>2026-12-18T01:35:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月に相次いだ大規模IT障害は、何が原因だったのか。米国企業を対象にした調査で48％が選んだのは、新たに発見された欠陥に対する「拙速なパッチ」だった。]]></summary>
+        <content type="html"><![CDATA[2026年11月に相次いだ大規模IT障害は、何が原因だったのか。米国企業を対象にした調査で48％が選んだのは、新たに発見された欠陥に対する「拙速なパッチ」だった。]]></content>
+        <published>2026-12-18T01:35:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【論文紹介】ソースデータの価値は動的！UDA Person ReIDのためのDUSV | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/yuyu4tech/articles/arxiv-2612-14609</id>
+        <link href="https://zenn.dev/yuyu4tech/articles/arxiv-2612-14609"/>
+        <updated>2026-12-18T01:00:08.000Z</updated>
+        <summary type="html"><![CDATA[正確な内容は原論文をご確認ください。 解いた課題: 教師なしドメイン適応（UDA）人物再識別（Person ReID）において、ソースデータの有用性がターゲットドメインや学習段階によって変化し、一部のデータが不適切な疑似ラベル形成を誘発する問題を解いた。 新しいアプローチ: ユニットを「ID-カメラ」粒度でモデル化し、ソース信頼性（SDE）とターゲット構造品質（TSE）を学習途中に再訓練なしで高速]]></summary>
+        <content type="html"><![CDATA[正確な内容は原論文をご確認ください。 解いた課題: 教師なしドメイン適応（UDA）人物再識別（Person ReID）において、ソースデータの有用性がターゲットドメインや学習段階によって変化し、一部のデータが不適切な疑似ラベル形成を誘発する問題を解いた。 新しいアプローチ: ユニットを「ID-カメラ」粒度でモデル化し、ソース信頼性（SDE）とターゲット構造品質（TSE）を学習途中に再訓練なしで高速評価する ISRE（In-Run Structural Response Estimation）と、動的な貢献度に応じて重みを変更する PRS 機構を備えた DUSV（Dual-Utility ...]]></content>
+        <author>
+            <name>BubobuboTech</name>
+        </author>
+        <published>2026-12-18T01:00:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ペンの軌跡を一画ずつ生成する手書き文字モデル（日本語の横書き・縦書き） | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/schift/articles/640324669f5c28</id>
+        <link href="https://zenn.dev/schift/articles/640324669f5c28"/>
+        <updated>2026-12-18T00:00:10.000Z</updated>
+        <summary type="html"><![CDATA[手書きのように見える文字を生成するモデルを作りました。このモデルは、ペンが紙の上を動く軌跡を一画ずつ、実際の書き順どおりに生成します。ステップごとにペンを押す強さ（筆圧）も一緒に出力されます。 入力: 書く文字と筆跡 出力: ペンの移動経路（ステップごとの移動方向と距離）、ペンを下ろす・離すタイミング、筆圧 結果が線で出力されるため、同じ結果を鉛筆、ボールペン、万年筆、筆ペンに切り替えて描画できま]]></summary>
+        <content type="html"><![CDATA[手書きのように見える文字を生成するモデルを作りました。このモデルは、ペンが紙の上を動く軌跡を一画ずつ、実際の書き順どおりに生成します。ステップごとにペンを押す強さ（筆圧）も一緒に出力されます。 入力: 書く文字と筆跡 出力: ペンの移動経路（ステップごとの移動方向と距離）、ペンを下ろす・離すタイミング、筆圧 結果が線で出力されるため、同じ結果を鉛筆、ボールペン、万年筆、筆ペンに切り替えて描画できます。 縦書きも同じモデルでそのまま書きます。 次の1ステップの移動（dx, dy）を25×25のマスから1つ選ぶTransformerです。文章を次の1単語ずつ書き進めるように、ペンの経路を次の...]]></content>
+        <author>
+            <name>Schift</name>
+        </author>
+        <published>2026-12-18T00:00:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html</id>
+        <link href="https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html"/>
+        <updated>2026-12-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。]]></summary>
+        <content type="html"><![CDATA[Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。]]></content>
+        <published>2026-12-18T00:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[エッジ VLM による物体検出：Qwen3-VL-4B を用いた物体検出 | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/shure/articles/edge-vlm-object-detection-qwen3vl</id>
+        <link href="https://zenn.dev/shure/articles/edge-vlm-object-detection-qwen3vl"/>
+        <updated>2026-12-17T23:48:52.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、Yusuke です。日本の産業の現場を AX するための AI エージェントや機械学習モデルを、AI エンジニアとして現場に入り込んで開発しています。 この記事では、手元の PC で動く小型の VLM に、言葉で指定した物を画像の中から探させた結果を紹介します。VLM（Vision-Language Model）は、画像を見て文章で答えるモデルです。この記事では、手元の PC で動く小]]></summary>
+        <content type="html"><![CDATA[こんにちは、Yusuke です。日本の産業の現場を AX するための AI エージェントや機械学習モデルを、AI エンジニアとして現場に入り込んで開発しています。 この記事では、手元の PC で動く小型の VLM に、言葉で指定した物を画像の中から探させた結果を紹介します。VLM（Vision-Language Model）は、画像を見て文章で答えるモデルです。この記事では、手元の PC で動く小型の VLM を、エッジ VLM と呼びます。 Alibaba が公開している VLM の Qwen3-VL-4B と Qwen3.5-4B を Mac で動かし、商品棚やキッチンなどの画像で「...]]></content>
+        <author>
+            <name>Yusuke</name>
+        </author>
+        <published>2026-12-17T23:48:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html</id>
+        <link href="https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html"/>
+        <updated>2026-12-17T23:30:00.000Z</updated>
+        <summary type="html"><![CDATA[JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。]]></summary>
+        <content type="html"><![CDATA[JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。]]></content>
+        <published>2026-12-17T23:30:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html</id>
+        <link href="https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html"/>
+        <updated>2026-12-17T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。]]></summary>
+        <content type="html"><![CDATA[三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。]]></content>
+        <published>2026-12-17T23:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/news/article/2612/18/2000004160/</id>
+        <link href="https://www.itmedia.co.jp/news/article/2612/18/2000004160/"/>
+        <updated>2026-12-17T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。]]></summary>
+        <content type="html"><![CDATA[AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。]]></content>
+        <published>2026-12-17T23:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/news/article/2612/18/2000004168/</id>
+        <link href="https://www.itmedia.co.jp/news/article/2612/18/2000004168/"/>
+        <updated>2026-12-17T22:10:50.000Z</updated>
+        <summary type="html"><![CDATA[Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。]]></summary>
+        <content type="html"><![CDATA[Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。]]></content>
+        <published>2026-12-17T22:10:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日本は「世界のデータセンター置き場」として勝てる？　カギは「半導体と電力」 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/business/articles/2612/18/news020.html</id>
+        <link href="https://www.itmedia.co.jp/business/articles/2612/18/news020.html"/>
+        <updated>2026-12-17T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。]]></summary>
+        <content type="html"><![CDATA[AIデータセンターの建設地として、日本が有望視されている。半導体チップの確保では有利にみられているが、電力の確保では課題が残る。データセンターを巡る日本の取り組みを追う。]]></content>
+        <published>2026-12-17T22:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[関数データ解析入門：5年間の心拍数を曲線のまま分析する | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/pillow_stat/articles/functional-data-analysis-heart-rate</id>
+        <link href="https://zenn.dev/pillow_stat/articles/functional-data-analysis-heart-rate"/>
+        <updated>2026-12-17T15:40:17.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「統計・機械学習の数理 Advent Calendar 2026」の 12 月 18 日の記事です。 はじめまして、pillow です。普段はデータサイエンティストとして働いています。今回は、大学院のときに勉強して面白かった 関数データ解析（Functional Data Analysis; FDA） について、自分の 5 年間の心拍数ログを使って分析しながら紹介します。 関数データ解析]]></summary>
+        <content type="html"><![CDATA[この記事は「統計・機械学習の数理 Advent Calendar 2026」の 12 月 18 日の記事です。 はじめまして、pillow です。普段はデータサイエンティストとして働いています。今回は、大学院のときに勉強して面白かった 関数データ解析（Functional Data Analysis; FDA） について、自分の 5 年間の心拍数ログを使って分析しながら紹介します。 関数データ解析は、1 日分の心拍数や電力需要のように時間軸に沿って観測されるデータを「1 本の滑らかな曲線＝1 サンプル」としてそのまま統計解析する枠組みです。本記事では厳密な数理には深く立ち入らず、「分散分...]]></content>
+        <author>
+            <name>pillow</name>
+        </author>
+        <published>2026-12-17T15:40:17.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ライブラリなしでニューラルネットワークを作る by Kotlin ②順伝播と逆伝播 | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/wansuko_cmd/articles/26988ef14136b4</id>
+        <link href="https://zenn.dev/wansuko_cmd/articles/26988ef14136b4"/>
+        <updated>2026-12-17T15:00:06.000Z</updated>
+        <summary type="html"><![CDATA[knist開発日記 Advent Calendar 2026 18日目。 前回は行列エンジンを作成した。 今回は作成したエンジンを使って、ニューラルネットワーク実装を追加していきたい。 作る層は以下の通り。 全結合層 バイアス項 活性化関数層(sigmoid) 出力層(sigmoidWithLoss) また、上記をまとめて扱うためのクラスNetworkも作成する。 実装に入る前に、まずニューラルネ]]></summary>
+        <content type="html"><![CDATA[knist開発日記 Advent Calendar 2026 18日目。 前回は行列エンジンを作成した。 今回は作成したエンジンを使って、ニューラルネットワーク実装を追加していきたい。 作る層は以下の通り。 全結合層 バイアス項 活性化関数層(sigmoid) 出力層(sigmoidWithLoss) また、上記をまとめて扱うためのクラスNetworkも作成する。 実装に入る前に、まずニューラルネットワークの全体像について軽く触れたい。 基本的にニューラルネットワークは合成関数のようなものである。 上記の図で言えば、入力に対してA -&amp;gt; B -&amp;gt; C...と処理を逐次実行して、最終的に出...]]></content>
+        <author>
+            <name>Wansuko-cmd</name>
+        </author>
+        <published>2026-12-17T15:00:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Databricks System TablesでDBU使用量を機能別、日別に集計してみた | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/fusic/articles/8f672c7191f7a2</id>
+        <link href="https://zenn.dev/fusic/articles/8f672c7191f7a2"/>
+        <updated>2026-12-17T13:53:07.000Z</updated>
+        <summary type="html"><![CDATA[Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの16日目です。 15日目は、Data Profilingで学習時と推論時のデータ分布を比べ、ドリフトを検出できるようにしました。 今回は、ここまでに作ったジョブやエンドポイントが、いつ、どれだけのDBUを使ったかを、System Tablesから機能別、日別に集計します。 この連載では、NYC]]></summary>
+        <content type="html"><![CDATA[Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの16日目です。 15日目は、Data Profilingで学習時と推論時のデータ分布を比べ、ドリフトを検出できるようにしました。 今回は、ここまでに作ったジョブやエンドポイントが、いつ、どれだけのDBUを使ったかを、System Tablesから機能別、日別に集計します。 この連載では、NYCのタクシーの乗車記録から、ゾーンごとに次の1時間の乗車数を予測するシステムを、Databricksのマネージド機能を1日に1つずつ足しながら作っています。15日目までに、サーバーレスのノートブッ...]]></content>
+        <author>
+            <name>xthixsl_ml@レオナ</name>
+        </author>
+        <published>2026-12-17T13:53:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[拡散モデルを1000ステップから3ステップへ — DDIMとEDMで「速く描く」 | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/oggata/articles/355e48c404241b</id>
+        <link href="https://zenn.dev/oggata/articles/355e48c404241b"/>
+        <updated>2026-12-17T13:08:37.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、Zenn の本 「Hugging Face ZeroGPUで作る世界モデル入門」 の第 6 章を、単独で読めるように再構成したものです。文中の「第 ○ 章」は、本の章番号を指します。 キーを押すと、AI が次の画面を「夢見て」描き出す——そんな小さな世界を、自分の手で作る本です。 左: 本物の世界（ゲームのプログラム） 右: 拡散モデルが夢見た世界。同じ行動を入力し、最初の 4 枚以外]]></summary>
+        <content type="html"><![CDATA[この記事は、Zenn の本 「Hugging Face ZeroGPUで作る世界モデル入門」 の第 6 章を、単独で読めるように再構成したものです。文中の「第 ○ 章」は、本の章番号を指します。 キーを押すと、AI が次の画面を「夢見て」描き出す——そんな小さな世界を、自分の手で作る本です。 左: 本物の世界（ゲームのプログラム） 右: 拡散モデルが夢見た世界。同じ行動を入力し、最初の 4 枚以外はすべてモデルが生成した画面 右側の画面を描いているのは、ゲームエンジンではなく拡散モデルです。壁の当たり判定も、ボールの跳ね返りも、コードでは一行も書いていません。モデルが動画から学んだもので...]]></content>
+        <author>
+            <name>Fumitoshi Ogata 緒方文俊</name>
+        </author>
+        <published>2026-12-17T13:08:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[VLM による画像解析入門：バナー画像で学ぶグラウンディングと物体検出の仕組み | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/shure/articles/vlm-grounding-image-recognition</id>
+        <link href="https://zenn.dev/shure/articles/vlm-grounding-image-recognition"/>
+        <updated>2026-12-17T12:58:51.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、Yusuke です。日本の産業の現場を AX するための AI エージェントや機械学習モデルを、AI エンジニアとして現場に入り込んで開発しています。 この記事では、VLM でバナー画像を解析しながら、VLM による画像解析の仕組みを解説します。VLM（Vision-Language Model）は、画像を見て文章で答えるモデルです。バナー画像は、SNS の広告などに使われる、写真と文]]></summary>
+        <content type="html"><![CDATA[こんにちは、Yusuke です。日本の産業の現場を AX するための AI エージェントや機械学習モデルを、AI エンジニアとして現場に入り込んで開発しています。 この記事では、VLM でバナー画像を解析しながら、VLM による画像解析の仕組みを解説します。VLM（Vision-Language Model）は、画像を見て文章で答えるモデルです。バナー画像は、SNS の広告などに使われる、写真と文字を 1 枚にまとめた画像です。 この記事は、2025 年 7 月に公開した記事を Zenn に移し、画像解析の入門として構成と文章を整えたものです。実験の内容とモデルの評価は、2025 年 7...]]></content>
+        <author>
+            <name>Yusuke</name>
+        </author>
+        <published>2026-12-17T12:58:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Databricks Data Profiling 試してみた | Zennの「機械学習」のフィード]]></title>
+        <id>https://zenn.dev/fusic/articles/64861db8af76c8</id>
+        <link href="https://zenn.dev/fusic/articles/64861db8af76c8"/>
+        <updated>2026-12-17T12:17:32.000Z</updated>
+        <summary type="html"><![CDATA[Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの15日目です。 14日目は、Lakeflow Jobsで、データの取り込みから再学習、バッチ推論までを1つのジョブにまとめました。 今回は、そのジョブとModel Servingが出した予測を実績と並べ、Data Profilingで誤差と入力の分布の変化を見張れるようにします。 この連載では]]></summary>
+        <content type="html"><![CDATA[Fusicのレオナです。 本ブログは、Databricksをキャッチアップするセルフアドベントカレンダーの15日目です。 14日目は、Lakeflow Jobsで、データの取り込みから再学習、バッチ推論までを1つのジョブにまとめました。 今回は、そのジョブとModel Servingが出した予測を実績と並べ、Data Profilingで誤差と入力の分布の変化を見張れるようにします。 この連載では、ニューヨーク市のタクシー乗車記録から、ゾーン別、1時間ごとの乗車数を予測しています。運用を続けると、季節やイベントで需要の分布が変わり、コードを変えなくても誤差が大きくなることがあるので、予測...]]></content>
+        <author>
+            <name>xthixsl_ml@レオナ</name>
+        </author>
+        <published>2026-12-17T12:17:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【G検定の復習】基礎から学び直す強化学習 ― 報酬から行動を学ぶ仕組みと、Q学習・方策勾配法・深層強化学習の違い | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/da39nbv3/articles/reinforcement-learning-gtest-csharp</id>
+        <link href="https://zenn.dev/da39nbv3/articles/reinforcement-learning-gtest-csharp"/>
+        <updated>2026-12-17T11:35:14.000Z</updated>
+        <summary type="html"><![CDATA[G検定の受験勉強では、限られた時間で広い範囲を学ぶ必要があり、一つひとつの仕組みをじっくり理解するところまでは手が回りませんでした。そこで、当時は理解したつもりになっていた内容を、改めて時間をかけて復習しています。 今回は、その中でも特に理解が曖昧だった強化学習を取り上げます。Q学習、方策勾配法、Actor-Critic、DQNなど、名前は覚えていても、それぞれが実際に何を学習し、どう動くのかを十]]></summary>
+        <content type="html"><![CDATA[G検定の受験勉強では、限られた時間で広い範囲を学ぶ必要があり、一つひとつの仕組みをじっくり理解するところまでは手が回りませんでした。そこで、当時は理解したつもりになっていた内容を、改めて時間をかけて復習しています。 今回は、その中でも特に理解が曖昧だった強化学習を取り上げます。Q学習、方策勾配法、Actor-Critic、DQNなど、名前は覚えていても、それぞれが実際に何を学習し、どう動くのかを十分に説明できずにいました。 用語の意味を覚えるだけならそれほど難しくありませんが、価値ベースと方策ベースの違いは何なのか、そもそも報酬や行動の選択確率はどのように計算しているのか、と考えると、抽...]]></content>
+        <author>
+            <name>nori3</name>
+        </author>
+        <published>2026-12-17T11:35:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「AIエージェント」の自律行動、その責任は誰が持つ？　権限設計と管理のポイント【無料資料】 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html</id>
+        <link href="https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html"/>
+        <updated>2026-12-17T08:30:00.000Z</updated>
+        <summary type="html"><![CDATA[AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。]]></summary>
+        <content type="html"><![CDATA[AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。]]></content>
+        <published>2026-12-17T08:30:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった　Anthropicが指摘する“真の元凶” | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html</id>
+        <link href="https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html"/>
+        <updated>2026-12-17T05:00:00.000Z</updated>
+        <summary type="html"><![CDATA[企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。]]></summary>
+        <content type="html"><![CDATA[企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。]]></content>
+        <published>2026-12-17T05:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIエージェントのID管理が「限界」に　大企業の3分の1がブロックチェーン導入へ【IDC予測】 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html</id>
+        <link href="https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html"/>
+        <updated>2026-12-17T05:00:00.000Z</updated>
+        <summary type="html"><![CDATA[IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みだ。人のID管理でさえ追い付かない中、既存の製品では何が足りないのか。]]></summary>
+        <content type="html"><![CDATA[IDCは、2030年までに大手企業CISOの3分の1がAIエージェントなどの非人間IDをブロックチェーン台帳で管理すると予測した。2029年には世界で10億を超えるAIエージェントが稼働する見込みだ。人のID管理でさえ追い付かない中、既存の製品では何が足りないのか。]]></content>
+        <published>2026-12-17T05:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得 | ITmedia AI＋ 最新記事一覧]]></title>
+        <id>https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/</id>
+        <link href="https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/"/>
+        <updated>2026-12-17T02:37:24.000Z</updated>
+        <summary type="html"><![CDATA[例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得できる。]]></summary>
+        <content type="html"><![CDATA[例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得できる。]]></content>
+        <published>2026-12-17T02:37:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Spectral Ordered-ULP (SpecULP): 2 Byte/param・マスターレス FP8 学習の理論と成果 | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/mas_i/articles/spectral-ordered-ulp</id>
+        <link href="https://zenn.dev/mas_i/articles/spectral-ordered-ulp"/>
+        <updated>2026-12-16T15:23:05.000Z</updated>
+        <summary type="html"><![CDATA[大規模言語モデル（LLM）の学習では、パラメータそのもの以上に「FP32 マスター重み」「オプティマイザの 1 次・2 次モーメント」「永続的な重み勾配テンソル」がメモリを圧迫します。標準的な FP32 AdamW では 1 パラメータあたり 16.00 Byte（重み 4B + 勾配 4B + 1 次モーメント 4B + 2 次モーメント 4B）を消費します。 SpecULP（Spectral ]]></summary>
+        <content type="html"><![CDATA[大規模言語モデル（LLM）の学習では、パラメータそのもの以上に「FP32 マスター重み」「オプティマイザの 1 次・2 次モーメント」「永続的な重み勾配テンソル」がメモリを圧迫します。標準的な FP32 AdamW では 1 パラメータあたり 16.00 Byte（重み 4B + 勾配 4B + 1 次モーメント 4B + 2 次モーメント 4B）を消費します。 SpecULP（Spectral Ordered-ULP） は、依存関係を torch&amp;gt;=2.3 のみに抑えた軽量 PyTorch ライブラリであり、Transformer の 2D 線形層を以下の構成で学習します。 FP32 ...]]></content>
+        <author>
+            <name>mas</name>
+        </author>
+        <published>2026-12-16T15:23:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【第4回】Attention解剖：MHA・GQA・MLAでKVキャッシュを極限まで削る仕組み | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/snafkin547/articles/agentic-arch-04-attention-kv-cache</id>
+        <link href="https://zenn.dev/snafkin547/articles/agentic-arch-04-attention-kv-cache"/>
+        <updated>2026-12-16T13:38:49.000Z</updated>
+        <summary type="html"><![CDATA[本記事は、本番AIエージェントのアーキテクチャを5層で体系化する全27回連載**「Agentic Workload 設計チートシート」**の 第4回 です。 現代のLLMは、32〜120層以上の同一ブロックを積み重ねた構造を持ち、各ブロックで Input + Position (RoPE) → RMSNorm → Attention Block（トークン間の文脈参照）→ RMSNorm → Fee]]></summary>
+        <content type="html"><![CDATA[本記事は、本番AIエージェントのアーキテクチャを5層で体系化する全27回連載**「Agentic Workload 設計チートシート」**の 第4回 です。 現代のLLMは、32〜120層以上の同一ブロックを積み重ねた構造を持ち、各ブロックで Input + Position (RoPE) → RMSNorm → Attention Block（トークン間の文脈参照）→ RMSNorm → Feed-Forward / MoE Block（知識処理） という2段階の処理を行います。Feed-Forward層が静的な重みに事実や手続きパターンを蓄えるのに対し、プロンプト内の過去トークンを動...]]></content>
+        <author>
+            <name>snafkin547</name>
+        </author>
+        <published>2026-12-16T13:38:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Enveda CASMI 2026 参加記録 | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/dalab/articles/5bde541ee04715</id>
+        <link href="https://zenn.dev/dalab/articles/5bde541ee04715"/>
+        <updated>2026-12-15T23:22:14.000Z</updated>
+        <summary type="html"><![CDATA[データアナリティクスラボ株式会社の森岡です。 今回、Kaggleの「Enveda CASMI 2026 - Molecule ID From Mass Spectra」（以下、CASMIコンペ）にチームで参加しました。最終結果は7,424チーム中5,167位でした。 コンペ中、私が気になっていたのは、公開ノートブックの改善はどこまで未知の分子にも通用するのかということです。 公開スコアを頼りに予測]]></summary>
+        <content type="html"><![CDATA[データアナリティクスラボ株式会社の森岡です。 今回、Kaggleの「Enveda CASMI 2026 - Molecule ID From Mass Spectra」（以下、CASMIコンペ）にチームで参加しました。最終結果は7,424チーム中5,167位でした。 コンペ中、私が気になっていたのは、公開ノートブックの改善はどこまで未知の分子にも通用するのかということです。 公開スコアを頼りに予測を調整し続けると、過学習するのではないか。そう考えて、自分の解法では細かな予測調整を避けました。結果は振るいませんでしたが、公開ノートブック12件の成績や優勝者の解法をもとに、何を見落としていた...]]></content>
+        <author>
+            <name>Jumpei Morioka</name>
+        </author>
+        <published>2026-12-15T23:22:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【論文解説】MIRA: 視覚潜在トークンを適応的に交互生成するマルチモーダル推論 | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/yuyu4tech/articles/arxiv-2612-15131</id>
+        <link href="https://zenn.dev/yuyu4tech/articles/arxiv-2612-15131"/>
+        <updated>2026-12-15T14:45:16.000Z</updated>
+        <summary type="html"><![CDATA[本記事は論文の内容を生成AIの補助を受けてまとめたものです。正確な内容は原論文をご確認ください。 近年、大規模言語モデル（LLM）の優れた言語推論能力をマルチモーダル領域に拡張した Vision-Language Models（VLMs） が急速に進化しています。しかし、従来のVLMは推論ステップ（Chain-of-Thought; CoT）をテキストトークンのみで表現しているため、物体の詳細な境]]></summary>
+        <content type="html"><![CDATA[本記事は論文の内容を生成AIの補助を受けてまとめたものです。正確な内容は原論文をご確認ください。 近年、大規模言語モデル（LLM）の優れた言語推論能力をマルチモーダル領域に拡張した Vision-Language Models（VLMs） が急速に進化しています。しかし、従来のVLMは推論ステップ（Chain-of-Thought; CoT）をテキストトークンのみで表現しているため、物体の詳細な境界、複雑な3D空間関係、幾何学的構造といった高密度な視覚情報を言語化する際に情報が欠落する 「セマンティック・ボトルネック（Semantic Bottleneck）」 という本質的な課題を抱えて...]]></content>
+        <author>
+            <name>BubobuboTech</name>
+        </author>
+        <published>2026-12-15T14:45:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PyTorchによるニューラルネットワークの実装：XOR分類と誤差逆伝播 | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/logickit/articles/logickit-normative-ai-agents-07</id>
+        <link href="https://zenn.dev/logickit/articles/logickit-normative-ai-agents-07"/>
+        <updated>2026-12-15T13:24:56.000Z</updated>
+        <summary type="html"><![CDATA[LogicKitの第7回です。前回はNumPyで線形回帰を実装しました。しかし、実際のデータには線形関数では表現できない関係が存在します。今回はPyTorchで小規模な多層ニューラルネットワークを構築し、非線形分類を学習させます。 実装：learning/neural_network.py 排他的論理和（XOR）は、二つの真理値のうち一方だけが真である場合に真となります。二値入力のXORを平面上に]]></summary>
+        <content type="html"><![CDATA[LogicKitの第7回です。前回はNumPyで線形回帰を実装しました。しかし、実際のデータには線形関数では表現できない関係が存在します。今回はPyTorchで小規模な多層ニューラルネットワークを構築し、非線形分類を学習させます。 実装：learning/neural_network.py 排他的論理和（XOR）は、二つの真理値のうち一方だけが真である場合に真となります。二値入力のXORを平面上に配置すると、正例と負例を一本の直線で分離することができません。 今回の実験では、連続的な二次元入力を用います。各点(x1,x2)の座標の積が正の場合をクラス1、それ以外をクラス0とします。符号が...]]></content>
+        <author>
+            <name>LogicKit</name>
+        </author>
+        <published>2026-12-15T13:24:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[音声合成のモデルを直接制御する手法を作ってみた | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/mkj/articles/b706cbd972e44c</id>
+        <link href="https://zenn.dev/mkj/articles/b706cbd972e44c"/>
+        <updated>2026-12-14T15:00:07.000Z</updated>
+        <summary type="html"><![CDATA[株式会社松尾研究所で働いている栗原です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 以前、「音声合成の日本語化手法が一般化した話」や、「音声合成に日本語を正しく読んでもらう話」を書きました。 今回は今までの記事と少し毛色が違うのですが、音声合成（TTS）モデルの中間表現（hidden state）を操作して、単語の読みを変える SpeechSplice という手法を]]></summary>
+        <content type="html"><![CDATA[株式会社松尾研究所で働いている栗原です。本記事は、松尾研究所 Advent Calendar 2026の記事です。 以前、「音声合成の日本語化手法が一般化した話」や、「音声合成に日本語を正しく読んでもらう話」を書きました。 今回は今までの記事と少し毛色が違うのですが、音声合成（TTS）モデルの中間表現（hidden state）を操作して、単語の読みを変える SpeechSplice という手法を開発しました。 私、音声合成の人なので国際会議で言うと音声系のInterspeech、ICASSPの人なのですが、今回思い立って自然言語系カンファレンス EACL 2027に投稿し、アクセプトさ...]]></content>
+        <author>
+            <name>Kiyoshi Kurihara</name>
+        </author>
+        <published>2026-12-14T15:00:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLMを支える数学入門 ― 仕組みを数式で理解する | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/yoshinn/books/llm-math-lessons</id>
+        <link href="https://zenn.dev/yoshinn/books/llm-math-lessons"/>
+        <updated>2026-12-12T21:51:49.000Z</updated>
+        <summary type="html"><![CDATA[大規模言語モデル（LLM）の中で実際に使われている数学を、ベクトル・確率・微分・Attention・RoPEまで順を追って解説します。数式の意味を直感と対応づけながら、「なぜLLMが動くのか」を土台から理解できることを目指す入門書です。]]></summary>
+        <content type="html"><![CDATA[大規模言語モデル（LLM）の中で実際に使われている数学を、ベクトル・確率・微分・Attention・RoPEまで順を追って解説します。数式の意味を直感と対応づけながら、「なぜLLMが動くのか」を土台から理解できることを目指す入門書です。]]></content>
+        <author>
+            <name>yoshishinnze</name>
+        </author>
+        <published>2026-12-12T21:51:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[同一原理で複数モダリティ（画像・音声・言語…）複数タスク（分類・生成・異常検知…）が動く「汎用脳型アーキテクチャ」を作った話 | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/taikatayose/articles/0210bb9ee91d96</id>
+        <link href="https://zenn.dev/taikatayose/articles/0210bb9ee91d96"/>
+        <updated>2026-12-12T07:12:58.000Z</updated>
+        <summary type="html"><![CDATA[「汎用脳型アーキテクチャを作った」と言うと大きく聞こえるかもしれませんが、ここで言う「汎用」とは AGI を作ったという意味ではありません。 画像・音声・言語・論理といった異なるモダリティだけでなく、分類・生成・欠損補完・異常検知といった異なるタスクまで、誤差逆伝播を使わない 1 つの局所学習アーキテクチャで統一的に動かせるようにした、という意味での汎用性です。 まずはブラウザ上でそのまま動くライ]]></summary>
+        <content type="html"><![CDATA[「汎用脳型アーキテクチャを作った」と言うと大きく聞こえるかもしれませんが、ここで言う「汎用」とは AGI を作ったという意味ではありません。 画像・音声・言語・論理といった異なるモダリティだけでなく、分類・生成・欠損補完・異常検知といった異なるタスクまで、誤差逆伝播を使わない 1 つの局所学習アーキテクチャで統一的に動かせるようにした、という意味での汎用性です。 まずはブラウザ上でそのまま動くライブデモを用意しています（インストール不要・すべてブラウザ内で推論と学習が動きます）。 ライブデモ： タブ 1：MNIST ＋ 無制限オンライン学習（vs CNN） 手描きで好きな記号（☆ や ♡...]]></content>
+        <author>
+            <name>Taisuke Katayose</name>
+        </author>
+        <published>2026-12-12T07:12:58.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【2026年最新版】Point Transformerの発展史【3次元点群処理】 | Zennの「ディープラーニング」のフィード]]></title>
+        <id>https://zenn.dev/tojo_mutsumi/articles/6b07459a665acf</id>
+        <link href="https://zenn.dev/tojo_mutsumi/articles/6b07459a665acf"/>
+        <updated>2026-12-12T06:03:21.000Z</updated>
+        <summary type="html"><![CDATA[3次元点群の深層学習において、PTv3 (Point Transformer V3) はスタンダード的な立ち位置を確立した。 そこで、本記事では彼らの論文を追いながら、PTv3について理解を深めることを目的とする。 PTv3を提案したグループによる研究の動向。 別グループによるPTv3の改善案。 数学的に厳密な説明。→論文を参照されたい。 3次元点群の深層学習における学術的背景（e.g., 非構造]]></summary>
+        <content type="html"><![CDATA[3次元点群の深層学習において、PTv3 (Point Transformer V3) はスタンダード的な立ち位置を確立した。 そこで、本記事では彼らの論文を追いながら、PTv3について理解を深めることを目的とする。 PTv3を提案したグループによる研究の動向。 別グループによるPTv3の改善案。 数学的に厳密な説明。→論文を参照されたい。 3次元点群の深層学習における学術的背景（e.g., 非構造性）。→参考になる記事がたくさんあるので、ご自身でお調べください。 他の深層学習モデルについての知見。→いずれ私が記事にするかもしれませんが、期待値低めでお願いします。 自然言語、2次元画像にお...]]></content>
+        <author>
+            <name>遠城睦海</name>
+        </author>
+        <published>2026-12-12T06:03:21.000Z</published>
+    </entry>
+</feed>
